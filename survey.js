@@ -4550,7 +4550,15 @@
             return d;
         }
         const fmtD = (iso) => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || today()); return digits(`${m[3]}/${m[2]}/${m[1]}`); };
-        const pageUrl = () => location.href.split('#')[0];
+        // the QR must open from any phone: a page served from this computer (Live Server 127.0.0.1, localhost,
+        // the home Wi-Fi, or a file) is replaced by the website's public address
+        const PUBLIC_URL = 'https://construction-solution.vercel.app/';
+        const isLocal = () => location.protocol === 'file:' || /^(localhost|127\.|0\.0\.0\.0|10\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.|\[::1\]|.*\.local$)/i.test(location.hostname);
+        const pageUrl = () => {
+            if (!isLocal()) return location.origin + location.pathname;
+            const u = String((((CS.site && CS.site()) || {}).contact || {}).siteUrl || '').trim();
+            return /^https:\/\/[^\s"'<>#]+$/i.test(u) ? u : PUBLIC_URL;
+        };
         const verifyUrl = (id) => `${pageUrl()}#verify/${id}`;
         // everything one sheet needs, in one object — the verification page draws the very same sheet from it
         async function model() {

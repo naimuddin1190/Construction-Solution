@@ -381,6 +381,8 @@ const FIREBASE_CONFIG = window.FIREBASE_CONFIG || {
             'ac.email': 'Email (opens in Gmail)',
             'ac.phone': 'Mobile number',
             'ac.social': 'Social links',
+            'ac.siteUrl': 'Public website link',
+            'ac.siteUrlHint': 'The address people open on the internet (e.g. https://construction-solution.vercel.app/). Demarcation QR codes open this link, so it must work from a phone.',
             'ac.socialHint': 'Leave a link empty to hide that icon.',
             'ac.waFloat': 'Floating WhatsApp & Gmail buttons',
             'ac.waFloat.d': 'Shown at the bottom corner of every page',
@@ -1517,6 +1519,8 @@ const FIREBASE_CONFIG = window.FIREBASE_CONFIG || {
             'ac.email': 'ইমেইল (জিমেইলে খুলবে)',
             'ac.phone': 'মোবাইল নম্বর',
             'ac.social': 'সোশ্যাল লিংক',
+            'ac.siteUrl': 'ওয়েবসাইটের পাবলিক লিংক',
+            'ac.siteUrlHint': 'ইন্টারনেটে যে ঠিকানায় সাইটটা খোলে (যেমন https://construction-solution.vercel.app/)। ডিমার্কেশনের QR স্ক্যান করলে এই লিংকে যায়, তাই মোবাইল থেকে খোলা যায় এমন লিংক দিন।',
             'ac.socialHint': 'কোনো লিংক খালি রাখলে সেই আইকন লুকানো থাকবে।',
             'ac.waFloat': 'ভাসমান হোয়াটসঅ্যাপ ও জিমেইল বাটন',
             'ac.waFloat.d': 'প্রতিটি পেজের নিচের কোণে দেখাবে',
@@ -2345,6 +2349,8 @@ const FIREBASE_CONFIG = window.FIREBASE_CONFIG || {
             whatsapp: '8801833515057',
             phone: '01833515057',
             email: 'uddinmdnaim10@gmail.com',
+            // the public web address — QR codes (demarcation verification) point here, never to 127.0.0.1 / localhost
+            siteUrl: 'https://construction-solution.vercel.app/',
             facebook: 'https://www.facebook.com/profile.php?id=100082555653933',
             instagram: 'https://www.instagram.com/mozumder_naim/',
             twitter: '',
@@ -3121,7 +3127,7 @@ const FIREBASE_CONFIG = window.FIREBASE_CONFIG || {
 
             const fc = forms.contact, c = SITE.contact;
             if (!isDirty(fc)) {
-            ['whatsapp', 'phone', 'email', 'facebook', 'instagram', 'twitter', 'linkedin'].forEach((k) => { el(fc, k).value = c[k] || ''; });
+            ['whatsapp', 'phone', 'email', 'siteUrl', 'facebook', 'instagram', 'twitter', 'linkedin'].forEach((k) => { el(fc, k).value = c[k] || ''; });
             el(fc, 'waMsgBn').value = (c.waMessage || {}).bn || '';
             el(fc, 'waMsgEn').value = (c.waMessage || {}).en || '';
             el(fc, 'waFloat').checked = !!c.waFloat;
@@ -3190,8 +3196,11 @@ const FIREBASE_CONFIG = window.FIREBASE_CONFIG || {
                 if (u && !safeUrl(u)) { toast(t('admin.badUrl')); el(f, k).focus(); return; }
                 social[k] = u;
             }
+            const siteUrl = v('siteUrl');
+            if (siteUrl && !safeUrl(siteUrl)) { toast(t('admin.badUrl')); el(f, 'siteUrl').focus(); return; }
             save({
                 contact: Object.assign(social, {
+                    siteUrl,
                     whatsapp: onlyDigits(v('whatsapp')),
                     phone: v('phone'),
                     email: v('email'),
