@@ -55,6 +55,8 @@ const FIREBASE_CONFIG = window.FIREBASE_CONFIG || {
             'page.about': 'About',
             'page.contact': 'Contact',
             'page.review': 'Leave a Review',
+            'page.verify': 'Verify demarcation',
+            'vf.sub': 'A demarcation sheet\'s QR code opens here — the record kept on this website.',
             'review.title': 'Leave a Review',
             'review.sub': 'Tell us how the calculators worked for you. For anything else, use the WhatsApp or Gmail buttons in the corner.',
             'badge.soon': 'Soon',
@@ -1189,6 +1191,8 @@ const FIREBASE_CONFIG = window.FIREBASE_CONFIG || {
             'page.about': 'আমাদের সম্পর্কে',
             'page.contact': 'যোগাযোগ',
             'page.review': 'রিভিউ দিন',
+            'page.verify': 'ডিমার্কেশন যাচাই',
+            'vf.sub': 'ডিমার্কেশন শিটের QR কোড স্ক্যান করলে এখানে খোলে — এই ওয়েবসাইটে সংরক্ষিত রেকর্ড।',
             'review.title': 'রিভিউ দিন',
             'review.sub': 'ক্যালকুলেটরগুলো কেমন লাগলো জানান। অন্য কোনো দরকারে কোণের হোয়াটসঅ্যাপ বা জিমেইল বাটনে চাপ দিন।',
             'badge.soon': 'শীঘ্রই',
@@ -2461,6 +2465,7 @@ const FIREBASE_CONFIG = window.FIREBASE_CONFIG || {
         { id: 'about',   icon: 'fa-circle-info',       keys: 'about developer আমাদের' },
         { id: 'review',  icon: 'fa-star',              keys: 'review rating feedback contact রিভিউ রেটিং মতামত যোগাযোগ' },
         { id: 'admin',   icon: 'fa-gauge-high' },
+        { id: 'verify',  icon: 'fa-certificate' },
     ];
     let currentPage = 'home';
 
@@ -3597,6 +3602,9 @@ const FIREBASE_CONFIG = window.FIREBASE_CONFIG || {
 
     function route() {
         let id = decodeURIComponent(location.hash.replace(/^#/, '')) || 'home';
+        // #verify/ABCD… — a demarcation's QR code: public, no login needed
+        let verifyId = '';
+        if (/^verify\//.test(id)) { verifyId = id.slice(7); id = 'verify'; }
         if (id === 'contact') { id = 'review'; history.replaceState(null, '', '#review'); }   // old links
         if (!PAGES.some((p) => p.id === id)) id = 'home';
         if (id === 'admin' && !IS_ADMIN) {
@@ -3626,6 +3634,7 @@ const FIREBASE_CONFIG = window.FIREBASE_CONFIG || {
         VIZ.show(id);
         if (id === 'plan') PLAN.show();
         if (id === 'survey' && window.SURVEY) window.SURVEY.show();
+        if (id === 'verify') { const go = () => (window.SURVEY && window.SURVEY.verify ? window.SURVEY.verify(verifyId) : setTimeout(go, 150)); go(); }
         if (id === 'admin') ADMIN.fill();
     }
     window.addEventListener('hashchange', route);
@@ -3637,7 +3646,7 @@ const FIREBASE_CONFIG = window.FIREBASE_CONFIG || {
         q = toEn(q.trim().toLowerCase());
         if (!q) return [];
         return PAGES.filter((p) => {
-            if (p.id === 'home' || p.id === 'admin') return false;
+            if (p.id === 'home' || p.id === 'admin' || p.id === 'verify') return false;
             if (CALC_IDS.includes(p.id) && !calcOn(p.id)) return false;
             const hay = `${I18N.en['page.' + p.id]} ${I18N.bn['page.' + p.id]} ${p.keys || ''}`.toLowerCase();
             return hay.includes(q);
@@ -9250,6 +9259,9 @@ const FIREBASE_CONFIG = window.FIREBASE_CONFIG || {
         site: () => SITE,
         adminSave: (partial, form) => ADMIN.save(partial, form),
         isAdmin: () => IS_ADMIN,
+        fb: () => ({ ready: FB.ready, db: FB.db, user: FB.user, authResolved: FB.authResolved }),
+        serverTime,
+        openAccount: () => PRO.open(),
     };
 
     /* ---------- Init ---------- */

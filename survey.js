@@ -478,6 +478,120 @@
         "sk.method": "বাহু ও দিক দিয়ে আঁকা (স্থানাঙ্ক পদ্ধতি)",
         "sv.c.reg": "এই সাইটে ধরা হয়েছে: ১ কাঠা = {kt} বর্গফুট · ১ কানি = {k} শতাংশ · ১ গণ্ডা = {g} শতাংশ",
         "sv.tab.blk": "ব্লক বণ্টন",
+        "dm.vno": "যাচাই নং",
+        "dm.qrLocal": "অফলাইন QR — যাচাই লিংক নেই",
+        "dm.listHead": "মাপের তালিকা (নকশায় নম্বর দেওয়া)",
+        "dm.seal": "অনলাইন যাচাইকৃত",
+        "dm.verified": "যাচাইকৃত",
+        "dm.defQual": "অনলাইন ডিজিটাল ডিমার্কেশন সেবা",
+        "dm.defOffice": "অনলাইন — যেকোনো জায়গা থেকে",
+        "dm.qrOffline": "ইন্টারনেট বা ডাটাবেস সংযোগ নেই — QR-এ যাচাই লিংক বসানো যায়নি",
+        "dm.qrLogin": "QR স্ক্যান করে যাচাইয়ের জন্য আগে লগইন করুন",
+        "dm.qrBig": "শিটটা অনেক বড় — ছবিগুলো ছোট করে আবার চেষ্টা করুন",
+        "dm.qrRules": "যাচাই রেকর্ড সেভ করার অনুমতি নেই — Firebase Rules-এ demarcations যোগ করতে হবে",
+        "dm.qrFail": "যাচাই রেকর্ড সেভ হলো না — আবার চেষ্টা করুন",
+        "dm.vReady": "যাচাই লিংক তৈরি — QR স্ক্যান করলে এই পেজ খুলবে",
+        "dm.copy": "লিংক কপি",
+        "dm.copied": "লিংক কপি হয়েছে",
+        "dm.vNone": "QR স্ক্যান করলে ওয়েবসাইটে এই ডিমার্কেশন \"যাচাইকৃত\" হিসেবে খুলবে। PDF/প্রিন্ট করার সময় নিজে থেকেই তৈরি হবে।",
+        "dm.vMake": "যাচাই লিংক তৈরি করুন",
+        "dm.vDone": "যাচাই লিংক তৈরি হয়েছে",
+        "dm.vLoading": "ডিমার্কেশন যাচাই করা হচ্ছে…",
+        "dm.vNotFound": "এই ডিমার্কেশন যাচাই করা যায়নি",
+        "dm.vBadId": "এই নম্বরে কোনো ডিমার্কেশন পাওয়া যায়নি। QR কোডটি আসল নয়, অথবা রেকর্ড মুছে ফেলা হয়েছে।",
+        "dm.vErr": "রেকর্ড পড়া যায়নি — একটু পরে আবার চেষ্টা করুন।",
+        "dm.vTitle": "যাচাইকৃত ডিজিটাল ডিমার্কেশন",
+        "dm.vSub": "এই ডিমার্কেশন শিটটি {s} ওয়েবসাইটে সংরক্ষিত রেকর্ডের সাথে মিলেছে।",
+        "dm.vNote": "QR থেকে খোলা শিটটির সাথে হাতের কাগজটি মিলিয়ে দেখুন — দাগ, মাপ বা পরিমাণে কোনো পার্থক্য থাকলে কাগজটি বদলানো হয়েছে।",
+        "dm.vCreated": "প্রথম তৈরি",
+        "dm.vUpdated": "সর্বশেষ হালনাগাদ",
+        "dm.defCompany": "ডিজিটাল ল্যান্ড সার্ভে",
+        "sv.sh.aria": "নকশাগুলো",
+        "sv.sh.n": "নকশা {n}",
+        "sv.sh.add": "নকশা যোগ (একাধিক)",
+        "sv.sh.rename": "নকশার নাম বদলান",
+        "sv.sh.renameH": "দুবার ক্লিক করে নাম বদলান",
+        "sv.sh.del": "এই নকশা মুছুন",
+        "sv.sh.delQ": "\"{n}\" নকশা আর এর সব দাগ মুছবেন?",
+        "sv.sh.added": "{n}টি নকশা যোগ হয়েছে — ওপরের তালিকা থেকে যেকোনোটায় যান",
+        "dm.src": "কোন নকশা থেকে ডিমার্কেশন",
+        "dm.srcH": "\"নকশা, মাপ ও বণ্টন\"-এ আপলোড করা যেকোনো মৌজা নকশা বেছে নিন — তার দাগ, মাপ, মৌজা তথ্য আর নকশার অংশ নিজে থেকে শিটে আসবে। চাইলে ব্লক বণ্টনের নকশা থেকেও করা যায়।",
+        "dm.src.blk": "ব্লক বণ্টনের নকশা",
+        "dm.src.map": "নকশা, মাপ ও বণ্টন — {n}",
+        "dm.emptyMap": "এই নকশায় এখনও কোনো দাগ আঁকা নেই — \"নকশা, মাপ ও বণ্টন\" ট্যাবে দাগগুলো এঁকে নিন।",
+        "dm.nameMap": "দাগের নাম \"নকশা, মাপ ও বণ্টন\" ট্যাবে বদলান",
+        "dm.f.autoMap": "মৌজা নকশার অংশ নিজে থেকে নিন",
+        "sv.tab.dmc": "ডিজিটাল ডিমার্কেশন",
+        "dm.title": "ডিজিটাল ডিমার্কেশন শিট",
+        "dm.sub": "\"নকশা, মাপ ও বণ্টন\"-এ আপলোড করা মৌজা নকশার দাগ (অথবা ব্লক বণ্টনের নকশা) থেকে পেশাদার ডিমার্কেশন শিট তৈরি হয় — স্কেল, মৌজা তথ্য, পরিমাপকের তথ্য, রঙিন দাগ-নকশা, সব বাহু ও কর্ণের মাপ, দাগ অনুযায়ী জমির পরিমাণ আর স্বাক্ষর। নিচে তথ্য দিন, ডানে সাথে সাথে শিটটা দেখতে পাবেন।",
+        "dm.empty": "আগে ব্লক বণ্টন ট্যাবে দাগগুলোর নকশা আঁকুন — সেখান থেকেই ডিমার্কেশন তৈরি হবে।",
+        "dm.g.mouza": "মৌজা ও দাগের তথ্য",
+        "dm.g.firm": "পরিমাপক / প্রতিষ্ঠান",
+        "dm.g.sheet": "শিট",
+        "dm.g.dags": "দাগ ও রং",
+        "dm.f.thana": "থানা / উপজেলা",
+        "dm.f.jl": "জে.এল নং",
+        "dm.f.sheet": "সিট নং",
+        "dm.f.dag": "দাগ নং",
+        "dm.f.survey": "নকশার জরিপ",
+        "dm.f.scale": "মৌজা নকশার স্কেল",
+        "dm.f.scaleU": "ইঞ্চি = ১ মাইল",
+        "dm.s.cs": "সি এস",
+        "dm.s.sa": "এস এ",
+        "dm.s.rs": "আর এস",
+        "dm.s.brs": "বি আর এস",
+        "dm.s.city": "সিটি জরিপ",
+        "dm.s.diara": "দিয়ারা",
+        "dm.f.company": "প্রতিষ্ঠানের নাম",
+        "dm.ph.company": "যেমন: আপনার ল্যান্ড সার্ভে",
+        "dm.f.name": "পরিমাপকের নাম",
+        "dm.f.qual": "পদবি / যোগ্যতা",
+        "dm.ph.qual": "সরকারি সনদ প্রাপ্ত সার্ভেয়ার / আমিন",
+        "dm.f.license": "সনদ / আইডি নং",
+        "dm.f.mobile": "মোবাইল",
+        "dm.f.email": "ইমেইল",
+        "dm.f.office": "অফিসের ঠিকানা",
+        "dm.f.logo": "লোগো",
+        "dm.f.sign": "স্বাক্ষর",
+        "dm.up": "ছবি দিন",
+        "dm.firmKeep": "পরিমাপকের তথ্য, লোগো আর স্বাক্ষর একবার দিলেই সব শিটে থেকে যাবে।",
+        "dm.f.head": "শিরোনাম",
+        "dm.ph.head": "ডিজিটাল ডিমার্কেশন",
+        "dm.f.unit": "জমির পরিমাণের একক",
+        "dm.u.dec": "শতক",
+        "dm.u.katha": "কাঠা",
+        "dm.u.acre": "একর",
+        "dm.u.sft": "বর্গফুট",
+        "dm.f.qr": "QR কোড দিন",
+        "dm.f.diag": "কর্ণের মাপ দেখান",
+        "dm.f.note": "নিচের মন্তব্য",
+        "dm.ph.note": "ফাঁকা রাখলে নিজে থেকে লেখা হবে",
+        "dm.f.map": "মৌজা নকশার অংশ (ঐচ্ছিক)",
+        "dm.f.mapH": "মৌজা ম্যাপের যে অংশে দাগগুলো আছে তার ছবি — টেবিলের নিচে বসবে",
+        "dm.dagsH": "প্রতিটি দাগের রং বদলাতে পারবেন। রাস্তা বা খাল চিহ্নিত করলে ধূসর হবে, পরিমাণে যোগ হবে না।",
+        "dm.color": "রং",
+        "dm.road": "রাস্তা",
+        "dm.outH": "PDF আর প্রিন্ট A4 সাইজে ৩০০ ডিপিআই — সর্বোচ্চ মানে। WhatsApp-এ PDF হিসেবে যায়।",
+        "dm.defHead": "ডিজিটাল ডিমার্কেশন",
+        "dm.defNote": "এটি অরিজিনাল {s} নকশা দ্বারা পর্যবেক্ষণ করে মাঠে মেপে ডিমার্কেশন রিপোর্ট করা হয়েছে।",
+        "dm.scaleTxt": "স্কেলঃ {s} ইঞ্চি = ১ মাইল",
+        "dm.inchIs": "১ ইঞ্চি = {f}'",
+        "dm.by": "পরিমাপক / প্রস্তুতকারক",
+        "dm.mob": "মোবাইল",
+        "dm.office": "অফিস",
+        "dm.date": "তারিখ",
+        "dm.c.N": "উঃ",
+        "dm.c.E": "পূ",
+        "dm.c.S": "দঃ",
+        "dm.c.W": "প",
+        "dm.t.no": "ক্র",
+        "dm.t.dag": "দাগ",
+        "dm.t.area": "জমির পরিমাণ",
+        "dm.t.total": "মোট",
+        "dm.drawScale": "নকশার স্কেলঃ ১ ইঞ্চি = {f} ফুট (প্রায়)",
+        "dm.madeWith": "কনস্ট্রাকশন সলিউশন দিয়ে তৈরি",
+        "dm.full": "ছবিগুলো অনেক বড় — জায়গা হচ্ছে না, ছোট ছবি দিন",
+        "dm.badImg": "ছবিটা খোলা গেল না",
         "bk.title": "ব্লক বণ্টন হিসাব (মাঠ খাতা)",
         "bk.sub": "জমিকে ব্লকে (A/1, A/2, B/1 …) ভাগ করে প্রতিটি ব্লকের বাহু ও কর্ণ মাপুন — প্রতিটি ব্লকের পরিমাণ, মালিক অনুযায়ী মোট ও প্রিন্টযোগ্য বণ্টন হিসাব নিজে থেকে তৈরি হবে।",
         "bk.how": "কিভাবে মাপবেন: চার বাহুর ব্লকে চার বাহুর সাথে একটি কর্ণ (প্রথম কোণ থেকে তৃতীয় কোণ) মাপুন; পাঁচ বাহুতে দুটি, ছয় বাহুতে তিনটি কর্ণ — সব কর্ণ প্রথম কোণ থেকে। আয়তাকার হলে শুধু দৈর্ঘ্য-প্রস্থ। মাপ ফুট-ইঞ্চিতে \"৩৮-২\" (৩৮ ফুট ২ ইঞ্চি) এভাবে লিখুন।",
@@ -1022,6 +1136,120 @@
         "sk.method": "Drawn from sides and directions (coordinate method)",
         "sv.c.reg": "This site uses: 1 katha = {kt} sft · 1 kani = {k} decimal · 1 gonda = {g} decimal",
         "sv.tab.blk": "Block division",
+        "dm.vno": "Verification no.",
+        "dm.qrLocal": "Offline QR — no verification link",
+        "dm.listHead": "Measurements (numbered on the map)",
+        "dm.seal": "Verified online",
+        "dm.verified": "Verified",
+        "dm.defQual": "Online digital demarcation service",
+        "dm.defOffice": "Online — from anywhere",
+        "dm.qrOffline": "No connection to the database — the QR has no verification link",
+        "dm.qrLogin": "Log in first so the QR can be verified",
+        "dm.qrBig": "The sheet is too large — use smaller pictures and try again",
+        "dm.qrRules": "Not allowed to save the verification record — add demarcations to the Firebase Rules",
+        "dm.qrFail": "The verification record was not saved — try again",
+        "dm.vReady": "Verification link ready — scanning the QR opens this page",
+        "dm.copy": "Copy link",
+        "dm.copied": "Link copied",
+        "dm.vNone": "Scanning the QR opens this demarcation on the website as \"verified\". It is made for you when you save the PDF or print.",
+        "dm.vMake": "Make the verification link",
+        "dm.vDone": "Verification link made",
+        "dm.vLoading": "Checking the demarcation…",
+        "dm.vNotFound": "This demarcation could not be verified",
+        "dm.vBadId": "No demarcation has this number. The QR code is not genuine, or the record was removed.",
+        "dm.vErr": "The record could not be read — try again in a moment.",
+        "dm.vTitle": "Verified digital demarcation",
+        "dm.vSub": "This demarcation sheet matches the record kept on the {s} website.",
+        "dm.vNote": "Compare the paper in hand with the sheet opened from the QR — any difference in dags, lengths or area means the paper was changed.",
+        "dm.vCreated": "First made",
+        "dm.vUpdated": "Last updated",
+        "dm.defCompany": "Digital Land Survey",
+        "sv.sh.aria": "Maps",
+        "sv.sh.n": "Map {n}",
+        "sv.sh.add": "Add maps (several)",
+        "sv.sh.rename": "Rename this map",
+        "sv.sh.renameH": "Double-click to rename",
+        "sv.sh.del": "Remove this map",
+        "sv.sh.delQ": "Remove \"{n}\" and all its plots?",
+        "sv.sh.added": "{n} maps added — switch between them in the list above",
+        "dm.src": "Make the demarcation from",
+        "dm.srcH": "Pick any mouza map uploaded in \"Map, measure & divide\" — its plots, measurements, mouza details and map excerpt come onto the sheet. The Block division drawing works too.",
+        "dm.src.blk": "Block division drawing",
+        "dm.src.map": "Map, measure & divide — {n}",
+        "dm.emptyMap": "No plots on this map yet — draw them in the \"Map, measure & divide\" tab.",
+        "dm.nameMap": "Rename plots in the \"Map, measure & divide\" tab",
+        "dm.f.autoMap": "Take the mouza map excerpt automatically",
+        "sv.tab.dmc": "Digital demarcation",
+        "dm.title": "Digital demarcation sheet",
+        "dm.sub": "Turns the plots of a mouza map in \"Map, measure & divide\" (or the Block division drawing) into a professional demarcation sheet — scale, mouza details, surveyor details, coloured dag map with every side and diagonal, area by dag and a signature. Fill in the details; the sheet updates on the right as you type.",
+        "dm.empty": "First draw the dags in the Block division tab — the demarcation is made from that drawing.",
+        "dm.g.mouza": "Mouza & dag",
+        "dm.g.firm": "Surveyor / company",
+        "dm.g.sheet": "Sheet",
+        "dm.g.dags": "Dags & colours",
+        "dm.f.thana": "Thana / Upazila",
+        "dm.f.jl": "J.L. no.",
+        "dm.f.sheet": "Sheet no.",
+        "dm.f.dag": "Dag no.",
+        "dm.f.survey": "Map survey",
+        "dm.f.scale": "Mouza map scale",
+        "dm.f.scaleU": "inches = 1 mile",
+        "dm.s.cs": "CS",
+        "dm.s.sa": "SA",
+        "dm.s.rs": "RS",
+        "dm.s.brs": "BRS",
+        "dm.s.city": "City survey",
+        "dm.s.diara": "Diara",
+        "dm.f.company": "Company name",
+        "dm.ph.company": "e.g. Your Land Survey",
+        "dm.f.name": "Surveyor's name",
+        "dm.f.qual": "Title / qualification",
+        "dm.ph.qual": "Govt. certified surveyor / Amin",
+        "dm.f.license": "Licence / ID no.",
+        "dm.f.mobile": "Mobile",
+        "dm.f.email": "Email",
+        "dm.f.office": "Office address",
+        "dm.f.logo": "Logo",
+        "dm.f.sign": "Signature",
+        "dm.up": "Add picture",
+        "dm.firmKeep": "Surveyor details, logo and signature are kept for every sheet.",
+        "dm.f.head": "Title",
+        "dm.ph.head": "Digital Demarcation",
+        "dm.f.unit": "Area unit",
+        "dm.u.dec": "decimal",
+        "dm.u.katha": "katha",
+        "dm.u.acre": "acre",
+        "dm.u.sft": "sq ft",
+        "dm.f.qr": "Add a QR code",
+        "dm.f.diag": "Show diagonal lengths",
+        "dm.f.note": "Note at the bottom",
+        "dm.ph.note": "Left empty, it is written for you",
+        "dm.f.map": "Mouza map excerpt (optional)",
+        "dm.f.mapH": "A picture of the part of the mouza map with these dags — placed under the table",
+        "dm.dagsH": "Change any dag's colour. Mark a road or canal and it turns grey and is left out of the area.",
+        "dm.color": "Colour",
+        "dm.road": "Road",
+        "dm.outH": "PDF and print are A4 at 300 dpi — top quality. WhatsApp sends the PDF.",
+        "dm.defHead": "Digital Demarcation",
+        "dm.defNote": "This demarcation report was prepared by measuring on site against the original {s} map.",
+        "dm.scaleTxt": "Scale: {s} inches = 1 mile",
+        "dm.inchIs": "1 inch = {f}'",
+        "dm.by": "Surveyed / prepared by",
+        "dm.mob": "Mobile",
+        "dm.office": "Office",
+        "dm.date": "Date",
+        "dm.c.N": "N",
+        "dm.c.E": "E",
+        "dm.c.S": "S",
+        "dm.c.W": "W",
+        "dm.t.no": "No.",
+        "dm.t.dag": "Dag",
+        "dm.t.area": "Area",
+        "dm.t.total": "Total",
+        "dm.drawScale": "Drawing scale: 1 inch ≈ {f} ft",
+        "dm.madeWith": "Made with Construction Solution",
+        "dm.full": "The pictures are too large to store — use smaller ones",
+        "dm.badImg": "That picture could not be opened",
         "bk.title": "Block division (field book)",
         "bk.sub": "Split the land into blocks (A/1, A/2, B/1 …) and measure each block's sides and diagonals — the area of every block, totals per owner and a printable division sheet are made for you.",
         "bk.how": "How to measure: for a 4-sided block measure the 4 sides and one diagonal (corner 1 to corner 3); 5 sides need 2 diagonals, 6 sides 3 — all from corner 1. A rectangle needs only length and width. Feet-inches can be typed as \"38-2\" (38 ft 2 in).",
@@ -1124,7 +1352,7 @@
     /* ---------- admin settings (Admin → Land Survey) ---------- */
     const CFG_DEF = {
         enabled: true, pro: true, showcase: true,
-        free: { map: false, field: false, blk: false, inh: false, kh: false, conv: true },
+        free: { map: false, field: false, blk: false, dmc: false, inh: false, kh: false, conv: true },
         tools: { magic: true, kml: true, wa: true, sketch: true },
         defaults: { ratio: 'r16', paper: 'a4', len: 'ftin', area: 'dec' },
         units: { kani: 40, ganda: 2, katha: 720 },
@@ -1456,6 +1684,59 @@
     }
     .bp-northrow { display: flex; align-items: center; gap: .3rem; }
     .bp-northrow .control { width: 4.8rem; text-align: center; }
+    .sv-sheets { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; padding: .55rem .9rem; border-bottom: 1px solid var(--line); background: var(--brand-50); }
+    .sv-sheet { display: inline-flex; align-items: center; border: 1px solid var(--line-2); border-radius: 99px; background: var(--surface, #fff); overflow: hidden; max-width: 16rem; }
+    .sv-sheet.on { border-color: var(--brand); box-shadow: 0 0 0 2px rgba(var(--brand-rgb), .18); }
+    .sv-sh-go { display: inline-flex; align-items: center; gap: .4rem; border: 0; background: none; padding: .38rem .75rem; font: inherit; font-size: .82rem; font-weight: 600; color: var(--ink-2); cursor: pointer; min-width: 0; }
+    .sv-sh-go span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .sv-sheet.on .sv-sh-go { color: var(--brand-ink); }
+    .sv-sh-x { border: 0; background: none; padding: .38rem .55rem .38rem .2rem; color: var(--muted); cursor: pointer; font-size: .75rem; }
+    .sv-sh-x:hover { color: var(--brand); }
+    .sv-sh-add { border-radius: 99px; }
+    .dm-src { display: grid; gap: .35rem; padding: .75rem .85rem; border: 2px solid var(--brand); border-radius: .9rem; background: var(--brand-50); }
+    .dm-src label { font-weight: 700; color: var(--brand-ink); }
+    .dm-src small { margin: 0; }
+    .dm-vlink { margin-top: .8rem; }
+    .dm-vok, .dm-vno { display: flex; align-items: center; gap: .7rem; padding: .7rem .85rem; border-radius: .8rem; font-size: .85rem; flex-wrap: wrap; }
+    .dm-vok { background: #f0fdf4; border: 1px solid #86efac; }
+    .dm-vok > i { color: #16a34a; font-size: 1.4rem; }
+    .dm-vok > div { flex: 1; min-width: 12rem; display: grid; }
+    .dm-vok a { color: var(--brand-ink); word-break: break-all; font-size: .78rem; }
+    .dm-vno { background: var(--brand-50); border: 1px dashed var(--brand); }
+    .dm-vno > i { color: var(--brand); font-size: 1.3rem; }
+    .dm-vno > span { flex: 1; min-width: 12rem; }
+    .dm-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 1.2rem; align-items: start; }
+    .dm-forms { display: grid; gap: .7rem; min-width: 0; }
+    .dm-sec { border: 1px solid var(--line-2); border-radius: .9rem; padding: .2rem .8rem .8rem; background: var(--surface, #fff); }
+    .dm-sec > summary { cursor: pointer; font-weight: 700; padding: .6rem 0; list-style: none; display: flex; align-items: center; gap: .5rem; color: var(--brand-ink); }
+    .dm-sec > summary::-webkit-details-marker { display: none; }
+    .dm-sec > summary::after { content: '\\25BE'; margin-left: auto; color: var(--muted); transition: transform .2s; }
+    .dm-sec:not([open]) > summary::after { transform: rotate(-90deg); }
+    .dm-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem .7rem; }
+    .dm-fields .field { min-width: 0; margin: 0; }
+    .dm-wide { grid-column: 1 / -1; }
+    .dm-inrow { display: flex; align-items: center; gap: .45rem; }
+    .dm-inrow .control { flex: 1; min-width: 0; }
+    .dm-inrow span { font-size: .8rem; color: var(--muted); white-space: nowrap; }
+    .dm-check { display: flex; align-items: center; gap: .4rem; font-size: .85rem; margin: .35rem 0; cursor: pointer; }
+    .dm-pics { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: .6rem; margin-top: .7rem; }
+    .dm-pic { display: flex; gap: .6rem; align-items: center; padding: .5rem; border: 1px dashed var(--line-2); border-radius: .7rem; min-width: 0; }
+    .dm-pic small { display: block; margin: .15rem 0 0; }
+    .dm-thumb { width: 3.6rem; height: 3.6rem; flex: none; border-radius: .5rem; background: var(--brand-50) center / contain no-repeat; border: 1px solid var(--line); }
+    .dm-thumb.wide { width: 5rem; }
+    .dm-thumb:not(.has)::before { content: '\\f03e'; font: 900 1.2rem/3.6rem 'Font Awesome 6 Free'; display: block; text-align: center; color: var(--muted); }
+    .dm-picbtns { display: flex; gap: .35rem; margin-top: .35rem; }
+    .dm-picbtns label { cursor: pointer; }
+    .dm-dags { display: grid; gap: .4rem; }
+    .dm-dag { display: grid; grid-template-columns: 2.4rem minmax(0, 1fr) auto auto; gap: .5rem; align-items: center; }
+    .dm-dag input[type="color"] { width: 2.4rem; height: 2.2rem; padding: 0; border: 1px solid var(--line-2); border-radius: .5rem; background: none; cursor: pointer; }
+    .dm-area { font-size: .8rem; font-weight: 600; color: var(--brand-ink); white-space: nowrap; }
+    .dm-side { position: sticky; top: 5.5rem; min-width: 0; }
+    .dm-prev { background: #e5e7eb; border-radius: .9rem; padding: .7rem; box-shadow: inset 0 0 0 1px var(--line); }
+    .dm-prev canvas { display: block; width: 100%; height: auto; background: #fff; box-shadow: 0 6px 24px rgba(15, 23, 42, .18); border-radius: .2rem; }
+    .dm-out { margin-top: .7rem; }
+    @media (max-width: 960px) { .dm-grid { grid-template-columns: 1fr; } .dm-side { position: static; } }
+    @media (max-width: 520px) { .dm-fields { grid-template-columns: 1fr; } .dm-dag { grid-template-columns: 2.4rem minmax(0, 1fr) auto; } .dm-dag .dm-check { grid-column: 2 / -1; } }
     .bk-top { display: flex; flex-wrap: wrap; gap: .5rem; align-items: flex-end; margin-bottom: .8rem; }
     .bk-top label { display: grid; gap: .2rem; font-size: .75rem; color: var(--muted); }
     .bk-addrow { display: flex; flex-wrap: wrap; gap: .45rem; margin: .7rem 0; }
@@ -1592,6 +1873,7 @@
         <button type="button" role="tab" data-svtab="map" aria-selected="true">${icon('fa-map-location-dot')}<span data-i18n="sv.tab.map"></span></button>
         <button type="button" role="tab" data-svtab="field" aria-selected="false">${icon('fa-ruler-combined')}<span data-i18n="sv.tab.field"></span></button>
         <button type="button" role="tab" data-svtab="blk" aria-selected="false">${icon('fa-table-cells-large')}<span data-i18n="sv.tab.blk"></span></button>
+        <button type="button" role="tab" data-svtab="dmc" aria-selected="false">${icon('fa-stamp')}<span data-i18n="sv.tab.dmc"></span></button>
         <button type="button" role="tab" data-svtab="inh" aria-selected="false">${icon('fa-people-roof')}<span data-i18n="sv.tab.inh"></span></button>
         <button type="button" role="tab" data-svtab="kh" aria-selected="false">${icon('fa-file-lines')}<span data-i18n="sv.tab.kh"></span></button>
         <button type="button" role="tab" data-svtab="conv" aria-selected="false">${icon('fa-right-left')}<span data-i18n="sv.tab.conv"></span></button>
@@ -1639,6 +1921,7 @@
                     <button type="button" class="icon-btn icon-btn-sm" id="sv-full" aria-pressed="false" data-i18n-title="sv.full" data-i18n-aria="sv.full"><i class="fa-solid fa-maximize"></i></button>
                 </div>
             </div>
+            <div class="sv-sheets" id="sv-sheets" role="tablist" data-i18n-aria="sv.sh.aria"></div>
             <div class="sv-main">
                 <div class="sv-left">
                     <div class="sv-hint"><i class="fa-solid fa-circle-info"></i><span id="sv-hint"></span></div>
@@ -1714,7 +1997,7 @@
                     </section>
                 </aside>
             </div>
-            <input type="file" id="sv-file" accept="image/*,application/pdf,.pdf" hidden>
+            <input type="file" id="sv-file" accept="image/*,application/pdf,.pdf" multiple hidden>
             <input type="file" id="sv-proj" accept=".json,application/json" hidden>
         </div>
     </div>
@@ -1906,6 +2189,86 @@
         </div>
     </div>
 
+    <!-- ===== digital demarcation ===== -->
+    <div class="sv-pane" data-svpane="dmc" hidden>
+        <div class="card">
+            <div class="card-head"><h2><i class="fa-solid fa-stamp"></i> <span data-i18n="dm.title"></span></h2></div>
+            <div class="card-body">
+                <p class="sv-note" style="margin:0 0 .8rem" data-i18n="dm.sub"></p>
+                <div class="sv-okbox" id="dm-empty" hidden style="margin:0 0 .9rem"><i class="fa-solid fa-circle-info"></i> <span data-i18n="dm.empty"></span> <button type="button" class="btn btn-soft btn-sm" data-dmact="goblk" style="margin-left:.4rem"><i class="fa-solid fa-table-cells-large"></i> <span data-i18n="sv.tab.blk"></span></button></div>
+                <div class="dm-grid">
+                    <div class="dm-forms">
+                        <div class="dm-src">
+                            <label for="dm-src"><i class="fa-solid fa-layer-group"></i> <span data-i18n="dm.src"></span></label>
+                            <select class="control" id="dm-src" data-dm="src"></select>
+                            <small class="set-help" data-i18n="dm.srcH"></small>
+                        </div>
+                        <details class="dm-sec" open>
+                            <summary><i class="fa-solid fa-map-location-dot"></i> <span data-i18n="dm.g.mouza"></span></summary>
+                            <div class="dm-fields">
+                                <div class="field"><label for="dm-mouza" data-i18n="sv.i.mouza"></label><input class="control" id="dm-mouza" data-dm="mouza" type="text" autocomplete="off" ></div>
+                                <div class="field"><label for="dm-thana" data-i18n="dm.f.thana"></label><input class="control" id="dm-thana" data-dm="thana" type="text" autocomplete="off" ></div>
+                                <div class="field"><label for="dm-jl" data-i18n="dm.f.jl"></label><input class="control" id="dm-jl" data-dm="jl" type="text" autocomplete="off" ></div>
+                                <div class="field"><label for="dm-sheet" data-i18n="dm.f.sheet"></label><input class="control" id="dm-sheet" data-dm="sheet" type="text" autocomplete="off" ></div>
+                                <div class="field"><label for="dm-district" data-i18n="sv.i.district"></label><input class="control" id="dm-district" data-dm="district" type="text" autocomplete="off" ></div>
+                                <div class="field"><label for="dm-dag" data-i18n="dm.f.dag"></label><input class="control" id="dm-dag" data-dm="dag" type="text" autocomplete="off" ></div>
+                                <div class="field"><label for="dm-khatian" data-i18n="sv.i.khatian"></label><input class="control" id="dm-khatian" data-dm="khatian" type="text" autocomplete="off" ></div>
+                                <div class="field"><label for="dm-survey" data-i18n="dm.f.survey"></label><select class="control" id="dm-survey" data-dm="survey"><option value="cs" data-i18n="dm.s.cs"></option><option value="sa" data-i18n="dm.s.sa"></option><option value="rs" data-i18n="dm.s.rs"></option><option value="brs" data-i18n="dm.s.brs"></option><option value="city" data-i18n="dm.s.city"></option><option value="diara" data-i18n="dm.s.diara"></option></select></div>
+                                <div class="field"><label for="dm-scale" data-i18n="dm.f.scale"></label><div class="dm-inrow"><input class="control" id="dm-scale" data-dm="scale" inputmode="decimal" autocomplete="off"><span data-i18n="dm.f.scaleU"></span></div></div>
+                            </div>
+                        </details>
+                        <details class="dm-sec" open>
+                            <summary><i class="fa-solid fa-user-tie"></i> <span data-i18n="dm.g.firm"></span></summary>
+                            <div class="dm-fields">
+                                <div class="field"><label for="dm-company" data-i18n="dm.f.company"></label><input class="control" id="dm-company" data-dm="company" type="text" autocomplete="off"  data-i18n-ph="dm.ph.company"></div>
+                                <div class="field"><label for="dm-name" data-i18n="dm.f.name"></label><input class="control" id="dm-name" data-dm="name" type="text" autocomplete="off" ></div>
+                                <div class="field"><label for="dm-qual" data-i18n="dm.f.qual"></label><input class="control" id="dm-qual" data-dm="qual" type="text" autocomplete="off"  data-i18n-ph="dm.ph.qual"></div>
+                                <div class="field"><label for="dm-license" data-i18n="dm.f.license"></label><input class="control" id="dm-license" data-dm="license" type="text" autocomplete="off" ></div>
+                                <div class="field"><label for="dm-mobile" data-i18n="dm.f.mobile"></label><input class="control" id="dm-mobile" data-dm="mobile" type="tel" autocomplete="off" ></div>
+                                <div class="field"><label for="dm-email" data-i18n="dm.f.email"></label><input class="control" id="dm-email" data-dm="email" type="email" autocomplete="off" ></div>
+                                <div class="field dm-wide"><label for="dm-office" data-i18n="dm.f.office"></label><input class="control" id="dm-office" data-dm="office" autocomplete="off"></div>
+                            </div>
+                            <div class="dm-pics">
+                                <div class="dm-pic" data-pic="logo"><div class="dm-thumb"></div><div><b data-i18n="dm.f.logo"></b><div class="dm-picbtns"><label class="btn btn-soft btn-sm"><i class="fa-solid fa-upload"></i> <span data-i18n="dm.up"></span><input type="file" accept="image/*" hidden data-up="logo"></label><button type="button" class="btn btn-ghost btn-sm" data-dmact="rm" data-k="logo"><i class="fa-solid fa-xmark"></i></button></div></div></div>
+                                <div class="dm-pic" data-pic="sign"><div class="dm-thumb"></div><div><b data-i18n="dm.f.sign"></b><div class="dm-picbtns"><label class="btn btn-soft btn-sm"><i class="fa-solid fa-upload"></i> <span data-i18n="dm.up"></span><input type="file" accept="image/*" hidden data-up="sign"></label><button type="button" class="btn btn-ghost btn-sm" data-dmact="rm" data-k="sign"><i class="fa-solid fa-xmark"></i></button></div></div></div>
+                            </div>
+                            <small class="set-help" data-i18n="dm.firmKeep"></small>
+                        </details>
+                        <details class="dm-sec" open>
+                            <summary><i class="fa-solid fa-file-lines"></i> <span data-i18n="dm.g.sheet"></span></summary>
+                            <div class="dm-fields">
+                                <div class="field"><label for="dm-head" data-i18n="dm.f.head"></label><input class="control" id="dm-head" data-dm="head" type="text" autocomplete="off"  data-i18n-ph="dm.ph.head"></div>
+                                <div class="field"><label for="dm-date" data-i18n="sv.e.date"></label><input class="control" id="dm-date" data-dm="date" type="date" autocomplete="off" ></div>
+                                <div class="field"><label for="dm-unit" data-i18n="dm.f.unit"></label><select class="control" id="dm-unit" data-dm="unit"><option value="dec" data-i18n="dm.u.dec"></option><option value="katha" data-i18n="dm.u.katha"></option><option value="acre" data-i18n="dm.u.acre"></option><option value="sft" data-i18n="dm.u.sft"></option></select></div>
+                                <div class="field"><label class="dm-check"><input type="checkbox" data-dm="qr"> <span data-i18n="dm.f.qr"></span></label><label class="dm-check"><input type="checkbox" data-dm="diag"> <span data-i18n="dm.f.diag"></span></label><label class="dm-check"><input type="checkbox" data-dm="autoMap"> <span data-i18n="dm.f.autoMap"></span></label></div>
+                                <div class="field dm-wide"><label for="dm-note" data-i18n="dm.f.note"></label><textarea class="control" id="dm-note" data-dm="note" rows="2" data-i18n-ph="dm.ph.note"></textarea></div>
+                            </div>
+                            <div class="dm-pics">
+                                <div class="dm-pic" data-pic="map"><div class="dm-thumb wide"></div><div><b data-i18n="dm.f.map"></b><small class="set-help" data-i18n="dm.f.mapH"></small><div class="dm-picbtns"><label class="btn btn-soft btn-sm"><i class="fa-solid fa-upload"></i> <span data-i18n="dm.up"></span><input type="file" accept="image/*" hidden data-up="map"></label><button type="button" class="btn btn-ghost btn-sm" data-dmact="rm" data-k="map"><i class="fa-solid fa-xmark"></i></button></div></div></div>
+                            </div>
+                        </details>
+                        <details class="dm-sec" open>
+                            <summary><i class="fa-solid fa-palette"></i> <span data-i18n="dm.g.dags"></span></summary>
+                            <div id="dm-dags"></div>
+                            <small class="set-help" data-i18n="dm.dagsH"></small>
+                        </details>
+                    </div>
+                    <div class="dm-side">
+                        <div class="dm-prev"><canvas id="dm-canvas" width="827" height="1170" aria-label=""></canvas></div>
+                        <div class="sv-outbtns dm-out">
+                            <button type="button" class="btn btn-primary btn-sm" data-dmout="pdf">${icon('fa-file-pdf')} <span>PDF</span></button>
+                            <button type="button" class="btn btn-soft btn-sm" data-dmout="png">${icon('fa-image')} <span>PNG</span></button>
+                            <button type="button" class="btn btn-soft btn-sm" data-dmout="print">${icon('fa-print')} <span data-i18n="sv.x.print"></span></button>
+                            <button type="button" class="btn btn-wa btn-sm" data-dmout="wa"><i class="fa-brands fa-whatsapp"></i> <span>WhatsApp</span></button>
+                        </div>
+                        <small class="set-help" data-i18n="dm.outH"></small>
+                        <div id="dm-vlink" class="dm-vlink"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <!-- ===== inheritance ===== -->
     <div class="sv-pane" data-svpane="inh" hidden>
         <div class="sv-grid2 ih-grid">
@@ -1958,6 +2321,7 @@
         $$('[data-svpane]', ROOT).forEach((p) => { p.hidden = p.dataset.svpane !== id; });
         if (id === 'map') MAP.resize();
         if (id === 'blk') BLOCK.show();
+        if (id === 'dmc') DMC.show();
         syncLock();
     }
     /* ---------- Pro lock (the unit converter stays free) ---------- */
@@ -4058,8 +4422,730 @@
             show() { resize(); if (!fitted) fit(); },
             geom: (b) => { const g = geom(Object.assign({ type: 'quad', dir: 'N', sides: [], diags: [] }, b)); return g.sft; },
             _plan: () => ({ P, F, bad, maxMis, cur, hist: hist.length, hi }),
+            // everything the demarcation sheet needs from the drawing
+            dmData() {
+                const M = ptMap();
+                return {
+                    north: P.north,
+                    faces: F.map((f) => ({ key: f.key, no: f.no, name: f.name, owner: f.owner, pts: f.pts, ids: f.ids, sft: f.sft, rigid: f.rigid, sides: f.sides })),
+                    lines: P.lines.map((l) => ({
+                        k: l.k,
+                        pts: l.p.map((id) => XY(id, M)),
+                        ids: l.p.slice(),
+                        parts: l.p.slice(0, -1).map((id, i) => { const mi = spanOf(l, id, l.p[i + 1]); return { ft: mi >= 0 ? l.m[mi].L : dist(XY(id, M), XY(l.p[i + 1], M)), measured: mi >= 0 }; }),
+                    })),
+                };
+            },
+            setFaceName(key, name) {
+                P.faces[key] = Object.assign({ name: '', owner: '' }, P.faces[key], { name: String(name || '').slice(0, 12) });
+                const f = F.find((x) => x.key === key); if (f) f.name = P.faces[key].name;
+                savePlan(); sig = ''; blocksUI(); draw(); refresh();
+            },
             _scr: (id) => { const r = stage.getBoundingClientRect(), q = toS(XY(id)); return [r.left + q[0], r.top + q[1]]; },
             _len: len,
+        };
+    })();
+
+    /* =========================================================
+       Digital demarcation sheet: a mouza map's plots (or the block
+       drawing) printed as a surveyor's A4 sheet — header boxes
+       (scale, mouza, surveyor, logo), title band (compass, date,
+       QR), coloured dag map with every measurement, area table,
+       mouza map excerpt, signature. The QR opens a verification
+       page on this website (record kept in Firestore).
+       ========================================================= */
+    const DMC = (() => {
+        const KEY = 'cc.survey.dmc', FKEY = 'cc.survey.firm', COL = 'demarcations';
+        const PAL = ['#a8e6ef', '#f8b9d4', '#f9c89b', '#fbe9a0', '#b3e5bc', '#b4c1f6', '#f6aaa4', '#d7c3f3', '#c8ecc4', '#ffd6a8', '#a9d8f5', '#f3c7e8'];
+        const ROAD = '#c9ced6', SITE_LOGO = 'LOGO%201.png';
+        const sv = (x, n) => String(x == null ? '' : x).slice(0, n || 200);
+        const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+        const cleanS = (o) => {
+            o = o && typeof o === 'object' ? o : {};
+            const faces = {}, vids = {};
+            Object.entries(o.faces && typeof o.faces === 'object' ? o.faces : {}).forEach(([k, v]) => { if (v) faces[String(k).slice(0, 400)] = { color: /^#[0-9a-f]{6}$/i.test(v.color) ? v.color : '', road: !!v.road }; });
+            Object.entries(o.vids && typeof o.vids === 'object' ? o.vids : {}).forEach(([k, v]) => { if (/^[A-Z0-9]{6,24}$/.test(v)) vids[String(k).slice(0, 40)] = v; });
+            return {
+                mouza: sv(o.mouza, 60), thana: sv(o.thana, 60), jl: sv(o.jl, 20), sheet: sv(o.sheet, 20), district: sv(o.district, 60), dag: sv(o.dag, 120), khatian: sv(o.khatian, 60),
+                survey: ['cs', 'sa', 'rs', 'brs', 'city', 'diara'].includes(o.survey) ? o.survey : 'rs',
+                scale: sv(o.scale || '16', 10), head: sv(o.head, 60), date: /^\d{4}-\d{2}-\d{2}$/.test(o.date) ? o.date : '', unit: ['dec', 'katha', 'acre', 'sft'].includes(o.unit) ? o.unit : 'dec',
+                qr: o.qr !== false, diag: o.diag !== false, note: sv(o.note, 400), map: typeof o.map === 'string' && o.map.startsWith('data:image/') ? o.map : '', faces,
+                src: typeof o.src === 'string' && /^(blk|map:s\d+)$/.test(o.src) ? o.src : '', autoMap: o.autoMap !== false, vids,
+            };
+        };
+        const cleanF = (o) => {
+            o = o && typeof o === 'object' ? o : {};
+            const pic = (x) => (typeof x === 'string' && x.startsWith('data:image/') ? x : '');
+            return { company: sv(o.company, 70), name: sv(o.name, 70), qual: sv(o.qual, 80), license: sv(o.license, 40), mobile: sv(o.mobile, 40), email: sv(o.email, 80), office: sv(o.office, 140), logo: pic(o.logo), sign: pic(o.sign) };
+        };
+        let S = cleanS(storage.get(KEY, null)), FM = cleanF(storage.get(FKEY, null));
+        const FIRM = ['company', 'name', 'qual', 'license', 'mobile', 'email', 'office'];
+        const save = () => { try { storage.set(KEY, S); storage.set(FKEY, FM); } catch (e) { toast(t('dm.full')); } };
+        const pane = $('[data-svpane="dmc"]', ROOT), cv = $('#dm-canvas');
+
+        /* ---------- images (logo, signature, mouza map) ---------- */
+        const IMG = new Map();
+        const imgOf = (url) => {
+            if (!url) return Promise.resolve(null);
+            if (!IMG.has(url)) IMG.set(url, new Promise((res) => {
+                const im = new Image();
+                im.onload = () => {
+                    if (url.startsWith('data:')) { res(im); return; }
+                    // a file picture (the site logo) must not lock the sheet against PDF/PNG export — e.g. opened from file://
+                    try { const c = document.createElement('canvas'); c.width = c.height = 4; const g = c.getContext('2d'); g.drawImage(im, 0, 0, 4, 4); c.toDataURL(); res(im); } catch (e) { res(null); }
+                };
+                im.onerror = () => res(null); im.src = url;
+            }));
+            return IMG.get(url);
+        };
+        // shrink an upload (or a data URL) so it fits in storage
+        function shrinkUrl(src, max, type) {
+            return new Promise((res, rej) => {
+                const im = new Image();
+                im.onerror = rej;
+                im.onload = () => {
+                    const k = Math.min(1, max / Math.max(im.width, im.height)), c = document.createElement('canvas');
+                    c.width = Math.max(1, Math.round(im.width * k)); c.height = Math.max(1, Math.round(im.height * k));
+                    const g = c.getContext('2d');
+                    if (type === 'image/jpeg') { g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); }
+                    g.drawImage(im, 0, 0, c.width, c.height);
+                    res(c.toDataURL(type, 0.86));
+                };
+                im.src = src;
+            });
+        }
+        const shrink = (file, max, type) => new Promise((res, rej) => { const fr = new FileReader(); fr.onerror = rej; fr.onload = () => shrinkUrl(fr.result, max, type).then(res, rej); fr.readAsDataURL(file); });
+
+        /* ---------- QR code (loaded only when it is wanted) ---------- */
+        let qrLib = null;
+        function loadQr() {
+            if (window.qrcode) return Promise.resolve(window.qrcode);
+            if (!qrLib) qrLib = new Promise((res) => {
+                const sc = document.createElement('script');
+                sc.src = 'https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js';
+                sc.onload = () => res(window.qrcode || null); sc.onerror = () => { qrLib = null; res(null); };
+                document.head.appendChild(sc);
+            });
+            return qrLib;
+        }
+
+        /* ---------- data from the map (or the block drawing) ---------- */
+        const unitName = (u) => t('dm.u.' + u);
+        const areaOf = (sft, u) => `${num(sft / AREA_U[u], u === 'sft' ? 2 : 3)} ${unitName(u)}`;
+        const srcOk = () => S.src === 'blk' || MAP.sheets().some((x) => 'map:' + x.id === S.src);
+        // no choice yet (or a removed map): the open map of "Map, measure & divide" — unless only the block drawing has plots
+        function pickSrc() {
+            if (srcOk()) return;
+            const cur = MAP.sheets().find((x) => x.cur) || MAP.sheets()[0];
+            S.src = !MAP.hasPlots() && BLOCK.dmData().faces.length ? 'blk' : 'map:' + cur.id;
+        }
+        async function data() {
+            pickSrc();
+            const d = S.src === 'blk' ? Object.assign({ info: {}, crop: '' }, BLOCK.dmData()) : await MAP.dmFrom(S.src.slice(4));
+            d.faces.forEach((f, i) => {
+                const o = S.faces[f.key] || {};
+                f.color = o.color || PAL[i % PAL.length]; f.road = !!o.road;
+                f.label = f.name || digits(f.no);
+            });
+            return d;
+        }
+        const fmtD = (iso) => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || today()); return digits(`${m[3]}/${m[2]}/${m[1]}`); };
+        const pageUrl = () => location.href.split('#')[0];
+        const verifyUrl = (id) => `${pageUrl()}#verify/${id}`;
+        // everything one sheet needs, in one object — the verification page draws the very same sheet from it
+        async function model() {
+            const d = await data(), site = (CS.site && CS.site()) || {}, ct = site.contact || {};
+            const V = (k) => S[k] || d.info[k] || '';
+            const own = !!(FM.company || FM.name);
+            const firm = {
+                company: FM.company || t('brand.name'),
+                name: FM.name || (own ? '' : t('brand.name')),
+                qual: FM.qual || (own ? t('dm.ph.qual') : t('dm.defQual')),
+                license: FM.license, mobile: FM.mobile || (own ? '' : ct.phone || ''), email: FM.email || (own ? '' : ct.email || ''),
+                office: FM.office || (own ? '' : t('dm.defOffice')),
+                logo: FM.logo || (own ? '' : SITE_LOGO), sign: FM.sign, site: !own,
+            };
+            const vid = S.vids[S.src] || '';
+            return {
+                v: 1, lang: CS.S.lang,
+                s: { survey: S.survey, scale: S.scale, head: S.head.trim() || t('dm.defHead'), date: S.date || today(), unit: S.unit, qr: S.qr, diag: S.diag, note: S.note.trim() || t('dm.defNote', { s: t('dm.s.' + S.survey) }) },
+                info: { mouza: V('mouza'), thana: V('thana'), jl: V('jl'), sheet: S.sheet, district: V('district'), dag: V('dag'), khatian: V('khatian') },
+                firm,
+                map: S.map || (S.autoMap ? d.crop : ''),
+                d: { north: d.north || 0, faces: d.faces.map((f) => ({ key: f.key, label: f.label, color: f.color, road: f.road, pts: f.pts, ids: f.ids, sft: f.sft })), lines: d.lines.map((l) => ({ k: l.k, pts: l.pts, ids: l.ids, parts: l.parts })) },
+                vid, qrUrl: vid ? verifyUrl(vid) : '',
+                foot: CFGX().foot[CS.S.lang] || CFGX().foot.bn || '',
+            };
+        }
+
+        /* ---------- the sheet (A4 portrait, 300 dpi) ---------- */
+        const W = 2480, H = 3508, TEAL = '#0f766e', TEAL2 = '#14897d', LINE = '#c0262d', INK = '#0f172a', MUT = '#475569';
+        const FNT = "'Noto Sans Bengali', 'Hind Siliguri', Poppins, system-ui, sans-serif";
+        // two turned rectangles overlap? (separating axis test)
+        function hit(a, b) {
+            const ax = [[Math.cos(a.ang), Math.sin(a.ang)], [-Math.sin(a.ang), Math.cos(a.ang)]], bx = [[Math.cos(b.ang), Math.sin(b.ang)], [-Math.sin(b.ang), Math.cos(b.ang)]];
+            const dx = b.x - a.x, dy = b.y - a.y;
+            for (const u of [...ax, ...bx]) {
+                const ra = a.hw * Math.abs(ax[0][0] * u[0] + ax[0][1] * u[1]) + a.hh * Math.abs(ax[1][0] * u[0] + ax[1][1] * u[1]);
+                const rb = b.hw * Math.abs(bx[0][0] * u[0] + bx[0][1] * u[1]) + b.hh * Math.abs(bx[1][0] * u[0] + bx[1][1] * u[1]);
+                if (Math.abs(dx * u[0] + dy * u[1]) > ra + rb) return false;
+            }
+            return true;
+        }
+        async function paint(c, sc, M) {
+            try { await document.fonts.ready; } catch (e) { /* ok */ }
+            const { s: SS, info: I, firm: FR, d } = M;
+            const [logo, sign, map, QR] = await Promise.all([imgOf(FR.logo), imgOf(FR.sign), imgOf(M.map), SS.qr ? loadQr() : null]);
+            c.width = Math.round(W * sc); c.height = Math.round(H * sc);
+            const g = c.getContext('2d');
+            g.setTransform(sc, 0, 0, sc, 0, 0);
+            g.fillStyle = '#fff'; g.fillRect(0, 0, W, H);
+            const font = (size, o) => `${o.bold ? 700 : o.w || 500} ${size}px ${FNT}`;
+            const measure = (s0, size, o = {}) => { g.font = font(size, o); return g.measureText(String(s0)).width; };
+            // text: fits into maxW by shrinking
+            const T = (s0, x, y, size, o = {}) => {
+                s0 = String(s0 == null ? '' : s0); if (!s0) return 0;
+                let fs = size;
+                g.font = font(fs, o);
+                if (o.max) { const w0 = g.measureText(s0).width; if (w0 > o.max) { fs = Math.max(size * 0.55, size * o.max / w0); g.font = font(fs, o); } }
+                g.save();
+                g.textAlign = o.align || 'left'; g.textBaseline = o.base || 'middle';
+                if (o.rot) { g.translate(x, y); g.rotate(o.rot); x = 0; y = 0; }
+                if (o.halo) { g.lineJoin = 'round'; g.lineWidth = o.halo; g.strokeStyle = '#fff'; g.strokeText(s0, x, y); }
+                g.fillStyle = o.color || INK; g.fillText(s0, x, y);
+                const w1 = g.measureText(s0).width;
+                g.restore();
+                return w1;
+            };
+            const wrap = (s0, maxW, size, o = {}) => {
+                g.font = font(size, o);
+                const words = String(s0).split(/\s+/), lines = []; let cur = '';
+                words.forEach((w0) => { const tr = cur ? cur + ' ' + w0 : w0; if (g.measureText(tr).width > maxW && cur) { lines.push(cur); cur = w0; } else cur = tr; });
+                if (cur) lines.push(cur);
+                return lines;
+            };
+            const rr = (x, y, w, h, r) => { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); };
+            const box = (x, y, w, h, o = {}) => {
+                rr(x, y, w, h, o.r == null ? 10 : o.r);
+                if (o.fill) { g.fillStyle = o.fill; g.fill(); }
+                if (o.stroke !== false) { g.save(); g.setLineDash(o.dash || []); g.lineWidth = o.lw || 3; g.strokeStyle = o.stroke || '#64748b'; g.stroke(); g.restore(); }
+            };
+            const contain = (im, x, y, w, h) => { if (!im) return null; const k = Math.min(w / im.width, h / im.height), iw = im.width * k, ih = im.height * k; g.drawImage(im, x + (w - iw) / 2, y + (h - ih) / 2, iw, ih); return { x: x + (w - iw) / 2, y: y + (h - ih) / 2, w: iw, h: ih }; };
+            const areaTxt = (sft) => areaOf(sft, SS.unit);
+
+            g.lineWidth = 5; g.strokeStyle = '#334155'; g.strokeRect(40, 40, W - 80, H - 80);
+
+            /* ---- header row ---- */
+            const y0 = 90, hh = 640, gap = 26, x1 = 90;
+            const w1 = 640, w2 = 540, w3 = 560, w4 = W - 90 - x1 - w1 - w2 - w3 - gap * 3;
+            const x2 = x1 + w1 + gap, x3 = x2 + w2 + gap, x4 = x3 + w3 + gap;
+            box(x1, y0, w1, hh, { stroke: '#94a3b8', lw: 3 });
+            box(x1 + 18, y0 + 18, w1 - 36, 110, { fill: TEAL, stroke: false, r: 8 });
+            T(FR.company, x1 + w1 / 2, y0 + 73, 48, { bold: true, color: '#fff', align: 'center', max: w1 - 70 });
+            box(x1 + 30, y0 + 160, w1 - 60, 110, { dash: [14, 10], stroke: '#334155', lw: 3, r: 6 });
+            const sIn = Math.max(pnum(SS.scale) || 16, 0.1), fpi = 5280 / sIn;
+            T(t('dm.scaleTxt', { s: CS.numPlain(sIn) }), x1 + w1 / 2, y0 + 215, 50, { bold: true, align: 'center', max: w1 - 100 });
+            const gx = x1 + 80, gw = w1 - 160, gy = y0 + 340, gh = 190, half = gw / 3;
+            T(t('dm.inchIs', { f: num(fpi, 1) }), gx + half, gy - 34, 30, { color: LINE, align: 'center', bold: true });
+            g.strokeStyle = '#334155'; g.lineWidth = 3; g.strokeRect(gx, gy, gw, gh);
+            g.fillStyle = '#e2e8f0'; g.fillRect(gx, gy, half * 0.12, gh); g.strokeRect(gx, gy, half * 0.12, gh);
+            for (let i = 1; i < 5; i++) { g.beginPath(); g.moveTo(gx, gy + gh * i / 5); g.lineTo(gx + gw, gy + gh * i / 5); g.lineWidth = 1.6; g.stroke(); }
+            [half, half * 2].forEach((x) => { g.beginPath(); g.moveTo(gx + x, gy); g.lineTo(gx + x, gy + gh); g.lineWidth = 3; g.stroke(); });
+            for (let i = 0; i <= 10; i++) { g.beginPath(); g.moveTo(gx + half * i / 10, gy + gh); g.lineTo(gx + half * Math.min(i + 1, 10) / 10, gy); g.lineWidth = 1.6; g.stroke(); }
+            [[0, num(fpi / 2, 0) + "'"], [half, '0'], [half * 2, num(fpi / 2, 0) + "'"], [gw, num(fpi, 1) + "'"]].forEach(([x, s0]) => T(s0, gx + x, gy + gh + 36, 28, { align: 'center', color: MUT }));
+            const infoH = 452;
+            box(x2, y0, w2, infoH, { stroke: '#94a3b8', lw: 3 });
+            const rows = [[t('sv.i.mouza'), I.mouza], [t('dm.f.thana'), I.thana], [t('dm.f.jl'), I.jl], [t('dm.f.sheet'), I.sheet], [t('sv.i.district'), I.district]];
+            if (I.khatian) rows.splice(4, 0, [t('sv.i.khatian'), I.khatian]);
+            const rh = (infoH - 40) / rows.length;
+            rows.forEach(([a, b], i) => {
+                const yy = y0 + 20 + rh * (i + 0.5), big = i === rows.length - 1;
+                T(a, x2 + 28, yy, big ? 44 : 36, { color: '#1e293b', w: 600, max: 190 });
+                T(`: ${digits(b || '')}`, x2 + 232, yy, big ? 46 : 38, { bold: big, max: w2 - 250 });
+            });
+            box(x2, y0 + infoH + 26, w2, hh - infoH - 26, { dash: [12, 9], stroke: '#334155', lw: 3, r: 6 });
+            T(`${t('dm.f.dag')} : ${digits(I.dag || d.faces.filter((f) => !f.road).map((f) => f.label).join(', '))}`, x2 + w2 / 2, y0 + infoH + 26 + (hh - infoH - 26) / 2, 40, { bold: true, align: 'center', max: w2 - 40 });
+            box(x3, y0, w3, hh, { stroke: '#94a3b8', lw: 3 });
+            box(x3 + 18, y0 + 18, w3 - 36, 96, { fill: TEAL, stroke: false, r: 8 });
+            T(t('dm.by'), x3 + w3 / 2, y0 + 66, 42, { bold: true, color: '#fff', align: 'center', max: w3 - 70 });
+            box(x3 + 30, y0 + 140, w3 - 60, 72, { stroke: TEAL2, lw: 2.5, r: 6 });
+            T(FR.qual, x3 + w3 / 2, y0 + 176, 32, { color: '#1d4ed8', w: 600, align: 'center', max: w3 - 90 });
+            T(FR.name, x3 + w3 / 2, y0 + 272, 44, { bold: true, align: 'center', max: w3 - 50 });
+            let yy3 = y0 + 360;
+            if (FR.license) { T(digits(FR.license), x3 + w3 / 2, yy3, 34, { align: 'center', max: w3 - 50 }); yy3 += 58; }
+            if (FR.mobile) { T(`${t('dm.mob')}: ${digits(FR.mobile)}`, x3 + w3 / 2, yy3, 34, { align: 'center', max: w3 - 50 }); yy3 += 58; }
+            if (FR.office) wrap(`${t('dm.office')}: ${FR.office}`, w3 - 60, 31).slice(0, 3).forEach((l) => { T(l, x3 + w3 / 2, yy3, 31, { align: 'center', color: '#1e293b' }); yy3 += 48; });
+            const lh = FR.email ? hh - 104 : hh;
+            box(x4, y0, w4, lh, { stroke: '#94a3b8', lw: 3 });
+            if (logo) {
+                if (FR.site) { contain(logo, x4 + 60, y0 + 40, w4 - 120, lh - 190); T(FR.company, x4 + w4 / 2, y0 + lh - 80, 34, { bold: true, color: TEAL, align: 'center', max: w4 - 50 }); }
+                else contain(logo, x4 + 20, y0 + 20, w4 - 40, lh - 40);
+            } else {
+                const ini = (FR.company || 'CS').trim().split(/\s+/).map((w0) => w0[0]).join('').slice(0, 2);
+                g.beginPath(); g.arc(x4 + w4 / 2, y0 + lh / 2 - 30, 130, 0, 7); g.fillStyle = '#e6f6f4'; g.fill(); g.lineWidth = 6; g.strokeStyle = TEAL; g.stroke();
+                T(ini, x4 + w4 / 2, y0 + lh / 2 - 26, 110, { bold: true, color: TEAL, align: 'center' });
+                T(FR.company, x4 + w4 / 2, y0 + lh / 2 + 160, 34, { bold: true, color: TEAL, align: 'center', max: w4 - 50 });
+            }
+            if (FR.email) { box(x4, y0 + hh - 84, w4, 84, { fill: TEAL, stroke: false, r: 8 }); T(FR.email, x4 + w4 / 2, y0 + hh - 42, 32, { color: '#fff', align: 'center', max: w4 - 30 }); }
+
+            /* ---- title band ---- */
+            const ty = y0 + hh + 34, th = 330;
+            box(x1, ty, W - 2 * x1, th, { fill: '#e8f7f5', stroke: '#b6e3dd', lw: 2, r: 10 });
+            const cx0 = x1 + 30, cw0 = 290;
+            box(cx0, ty + 24, cw0, th - 48, { dash: [12, 9], stroke: '#334155', lw: 2.5, r: 6, fill: '#fff' });
+            const ccx = cx0 + cw0 / 2, ccy = ty + th / 2, R = 92, nb = (d.north || 0) * Math.PI / 180;
+            g.save(); g.translate(ccx, ccy); g.rotate(nb);
+            g.lineWidth = 4; g.strokeStyle = INK;
+            g.beginPath(); g.arc(0, 0, R * 0.55, 0, 7); g.stroke();
+            g.beginPath(); g.moveTo(0, -R); g.lineTo(0, R); g.moveTo(-R, 0); g.lineTo(R, 0); g.stroke();
+            g.beginPath(); g.moveTo(0, -R - 6); g.lineTo(14, -R + 26); g.lineTo(-14, -R + 26); g.closePath(); g.fillStyle = '#e11d48'; g.fill();
+            g.restore();
+            [['N', 0], ['E', 90], ['S', 180], ['W', 270]].forEach(([k0, a]) => { const b0 = nb + a * Math.PI / 180; T(t('dm.c.' + k0), ccx + Math.sin(b0) * (R + 32), ccy - Math.cos(b0) * (R + 32), 32, { bold: true, align: 'center', color: k0 === 'N' ? '#e11d48' : INK }); });
+            const qrW = SS.qr && QR ? 250 : 0, tx0 = cx0 + cw0 + 40, tx1 = W - x1 - 30 - (qrW ? qrW + 40 : 0);
+            box(tx0, ty + 24, tx1 - tx0, 172, { fill: '#fff', stroke: false, r: 8 });
+            T(SS.head, (tx0 + tx1) / 2, ty + 92, 92, { bold: true, color: TEAL, align: 'center', max: tx1 - tx0 - 60 });
+            g.lineWidth = 3; g.strokeStyle = INK;
+            g.beginPath(); g.moveTo(tx0 + 40, ty + 158); g.lineTo(tx1 - 40, ty + 158); g.stroke();
+            g.beginPath(); g.moveTo(tx0 + 240, ty + 182); g.lineTo(tx1 - 240, ty + 182); g.lineWidth = 2; g.stroke();
+            const dw = 640;
+            box((tx0 + tx1) / 2 - dw / 2, ty + 216, dw, 92, { fill: '#fff', stroke: false, r: 8 });
+            T(`${t('dm.date')}: ${fmtD(SS.date)}`, (tx0 + tx1) / 2, ty + 262, 44, { bold: true, align: 'center' });
+            const nonRoad = d.faces.filter((f) => !f.road), total = nonRoad.reduce((a, f) => a + f.sft, 0);
+            if (qrW) {
+                try {
+                    const q = QR(0, 'M');
+                    // with a verification record: its web address; without one: the key facts as text
+                    q.addData(M.qrUrl || unescape(encodeURIComponent([FR.company, FR.name, FR.mobile && 'Mob: ' + FR.mobile, I.mouza && 'Mouza: ' + I.mouza, I.jl && 'JL: ' + I.jl, `Dag: ${I.dag || nonRoad.map((f) => f.label).join(', ')}`, `Area: ${(total / AREA_U.dec).toFixed(3)} dec`, `Date: ${fmtD(SS.date)}`].filter(Boolean).join('\n'))));
+                    q.make();
+                    const n = q.getModuleCount(), qx = W - x1 - 30 - qrW, qy = ty + 18, cell = qrW / (n + 2);
+                    g.fillStyle = '#fff'; g.fillRect(qx, qy, qrW, qrW); g.fillStyle = INK;
+                    for (let r0 = 0; r0 < n; r0++) for (let c0 = 0; c0 < n; c0++) if (q.isDark(r0, c0)) g.fillRect(qx + cell * (c0 + 1), qy + cell * (r0 + 1), Math.ceil(cell), Math.ceil(cell));
+                    T(M.vid ? `${t('dm.vno')}: ${M.vid}` : t('dm.qrLocal'), qx + qrW / 2, qy + qrW + 26, 24, { align: 'center', bold: !!M.vid, color: M.vid ? TEAL : MUT, max: qrW + 30 });
+                } catch (e) { /* no QR */ }
+            }
+
+            /* ---- main box: table, label list, mouza map, coloured drawing ---- */
+            const my = ty + th + 34, mh = H - 560 - my, mx = x1, mw = W - 2 * x1;
+            box(mx, my, mw, mh, { stroke: TEAL2, lw: 4, r: 4 });
+            const tX = mx + 40, tY = my + 50, tW = 700, cols = [90, 230, tW - 320];
+            const tr = nonRoad;
+            const rH = tr.length > 18 ? Math.max(44, 1150 / (tr.length + 2)) : 66, tH = rH * (tr.length + 2);
+            g.fillStyle = '#e2e8f0'; g.fillRect(tX, tY, tW, rH);
+            g.fillStyle = '#f0fdfa'; g.fillRect(tX, tY + rH * (tr.length + 1), tW, rH);
+            g.strokeStyle = '#475569'; g.lineWidth = 2;
+            for (let i = 0; i <= tr.length + 2; i++) { g.beginPath(); g.moveTo(tX, tY + rH * i); g.lineTo(tX + tW, tY + rH * i); g.stroke(); }
+            let cxp = tX; [0, ...cols].forEach((w0) => { cxp += w0; g.beginPath(); g.moveTo(cxp, tY); g.lineTo(cxp, tY + tH); g.stroke(); });
+            const fsT = Math.min(34, rH * 0.52);
+            [[t('dm.t.no'), cols[0]], [t('dm.t.dag'), cols[1]], [t('dm.t.area'), cols[2]]].reduce((x, [s0, w0]) => { T(s0, x + w0 / 2, tY + rH / 2, fsT, { bold: true, align: 'center', max: w0 - 16 }); return x + w0; }, tX);
+            tr.forEach((f, i) => {
+                const yy = tY + rH * (i + 1.5);
+                g.fillStyle = f.color; g.fillRect(tX + 8, tY + rH * (i + 1) + 8, 14, rH - 16);
+                T(digits(i + 1), tX + cols[0] / 2 + 6, yy, fsT, { align: 'center' });
+                T(f.label, tX + cols[0] + cols[1] / 2, yy, fsT, { align: 'center', w: 600, max: cols[1] - 16 });
+                T(areaTxt(f.sft), tX + cols[0] + cols[1] + cols[2] / 2, yy, fsT, { align: 'center', max: cols[2] - 16 });
+            });
+            T(t('dm.t.total'), tX + (cols[0] + cols[1]) / 2, tY + rH * (tr.length + 1.5), fsT, { bold: true, align: 'center' });
+            T(areaTxt(total), tX + cols[0] + cols[1] + cols[2] / 2, tY + rH * (tr.length + 1.5), fsT, { bold: true, align: 'center', color: TEAL, max: cols[2] - 16 });
+            let leftY = tY + tH + 40;                              // what is under the table so far
+            const extra = [];                                     // measurements with no free room on the drawing → listed by number
+            let all = []; d.lines.forEach((l) => { all = all.concat(l.pts); }); d.faces.forEach((f) => { all = all.concat(f.pts); });
+            if (!all.length) T(t('dm.empty'), mx + mw / 2 + 300, my + mh / 2, 40, { align: 'center', color: MUT, max: mw - tW - 200 });
+            else {
+                const b = bbox(all), bwF = Math.max(b.x1 - b.x0, 1), bhF = Math.max(b.y1 - b.y0, 1), pad = 150;
+                const A1 = { x: tX + tW + 50, y: my + 40, w: mx + mw - 40 - (tX + tW + 50), h: mh - 80 };
+                const A2 = { x: mx + 40, y: tY + tH + 40, w: mw - 80, h: my + mh - 40 - (tY + tH + 40) };
+                const kOf = (A) => Math.min((A.w - pad * 2) / bwF, (A.h - pad * 2) / bhF);
+                const A = !map && A2.h > 500 && kOf(A2) > kOf(A1) * 1.15 ? A2 : A1, k = kOf(A);
+                if (A === A2) leftY = my + mh;
+                const ox = A.x + (A.w - bwF * k) / 2, oy = A.y + (A.h - bhF * k) / 2;
+                const X = (p) => [ox + (p[0] - b.x0) * k, oy + (p[1] - b.y0) * k];
+                d.faces.forEach((f) => {
+                    g.beginPath(); f.pts.map(X).forEach((q, j) => (j ? g.lineTo(q[0], q[1]) : g.moveTo(q[0], q[1]))); g.closePath();
+                    g.fillStyle = f.road ? ROAD : f.color; g.fill();
+                });
+                const cnt = new Map(); const pk = (a, b2) => (a < b2 ? a + '-' + b2 : b2 + '-' + a);
+                d.faces.forEach((f) => f.ids.forEach((id, i) => { const kk = pk(id, f.ids[(i + 1) % f.ids.length]); cnt.set(kk, (cnt.get(kk) || 0) + 1); }));
+                const cen = X(centroid(d.faces.length ? d.faces.reduce((acc, f) => acc.concat(f.pts), []) : all));
+                const rot = (A0, B0) => { let r0 = Math.atan2(B0[1] - A0[1], B0[0] - A0[0]); if (r0 > Math.PI / 2) r0 -= Math.PI; if (r0 < -Math.PI / 2) r0 += Math.PI; return r0; };
+                const fsL = Math.max(24, Math.min(34, k * 1.6));
+                const placed = [];                                // boxes already on the drawing: nothing may overlap them
+                const inside = (bx) => { const r = Math.abs(bx.hw * Math.cos(bx.ang)) + Math.abs(bx.hh * Math.sin(bx.ang)), r2 = Math.abs(bx.hw * Math.sin(bx.ang)) + Math.abs(bx.hh * Math.cos(bx.ang)); return bx.x - r > A.x + 6 && bx.x + r < A.x + A.w - 6 && bx.y - r2 > A.y + 6 && bx.y + r2 < A.y + A.h - 34; };
+                const free = (bx) => inside(bx) && !placed.some((q) => hit(bx, q));
+                // dag numbers first: they always get their place (shrunk to fit their own block)
+                const dagLab = d.faces.map((f) => {
+                    const c0 = X(labelPt(f.pts)), text = f.road ? t('dm.road') : f.label;
+                    let sz = Math.max(30, Math.min(54, Math.sqrt(f.sft) * k * 0.22));
+                    for (let i = 0; i < 6; i++) { const bx = { x: c0[0], y: c0[1], hw: measure(text, sz, { bold: true }) / 2 + 6, hh: sz * 0.62, ang: 0 }; if (!placed.some((q) => hit(bx, q)) || sz <= 22) { placed.push(bx); break; } sz *= 0.85; }
+                    return { c0, text, sz };
+                });
+                // a label is tried at several places and sizes; never drawn on top of another one
+                const tryPlace = (text, cands, sizes, opt) => {
+                    for (const fs0 of sizes) {
+                        const hw = measure(text, fs0, opt) / 2 + 8, hh0 = fs0 * 0.62;
+                        for (const p of cands) { const bx = { x: p[0], y: p[1], hw, hh: hh0, ang: p[2] }; if (free(bx)) { placed.push(bx); return { x: p[0], y: p[1], ang: p[2], fs: fs0 }; } }
+                    }
+                    return null;
+                };
+                const sideLabels = [], diagLabels = [], marks = [], dims = [];
+                // measured length of each side, by its two corner ids
+                const partOf = new Map();
+                d.lines.filter((l) => l.k !== 'd').forEach((l) => { for (let j = 0; j < l.pts.length - 1; j++) partOf.set(pk(l.ids[j], l.ids[j + 1]), l.parts[j]); });
+                const boxIn = (bx, P) => {                         // all four corners of a label inside its own dag
+                    const c = Math.cos(bx.ang), s = Math.sin(bx.ang);
+                    return [[-1, -1], [1, -1], [1, 1], [-1, 1]].every(([a, b2]) => inPoly([bx.x + a * bx.hw * c - b2 * bx.hh * s, bx.y + a * bx.hw * s + b2 * bx.hh * c], P));
+                };
+                // every dag gets the length of each of its sides INSIDE itself, on a dimension line ←—— 25'-6" ——→
+                // that runs exactly from one corner to the next
+                const covered = new Set(), edges = [];
+                d.faces.forEach((f) => {
+                    const P = f.pts.map(X);
+                    for (let i = 0; i < P.length; i++) {
+                        const j = (i + 1) % P.length, P0 = P[i], P1 = P[j], L = Math.hypot(P1[0] - P0[0], P1[1] - P0[1]);
+                        if (L < 6) continue;
+                        const key = pk(f.ids[i], f.ids[j]); covered.add(key);
+                        const part = partOf.get(key) || { ft: Math.hypot(f.pts[j][0] - f.pts[i][0], f.pts[j][1] - f.pts[i][1]), measured: false };
+                        const ux = (P1[0] - P0[0]) / L, uy = (P1[1] - P0[1]) / L;
+                        let nx = -uy, ny = ux;
+                        const mid = [(P0[0] + P1[0]) / 2, (P0[1] + P1[1]) / 2];
+                        if (!inPoly([mid[0] + nx * 4, mid[1] + ny * 4], P)) { nx = -nx; ny = -ny; }   // point into the dag
+                        edges.push({ f, P, P0, P1, L, ux, uy, nx, ny, part, text: (part.measured ? '' : '≈') + fmtLen(part.ft, 'ftin') });
+                    }
+                });
+                edges.sort((a, b2) => a.L - b2.L);                // short sides first: they have the fewest places to go
+                edges.forEach((e) => {
+                    const { P, P0, P1, L, ux, uy, nx, ny, text } = e, ang = rot(P0, P1);
+                    let done = null;
+                    for (const fs0 of [fsL, fsL * 0.86, fsL * 0.74, fsL * 0.64]) {
+                        const hw = measure(text, fs0, { w: 600 }) / 2 + 8, hh0 = fs0 * 0.6;
+                        if (hw * 2 + 28 > L) continue;                 // must fit between the two arrow heads
+                        for (const o of [hh0 + 8, hh0 * 2 + 14, hh0 * 3 + 20]) {
+                            const room = (L / 2 - hw - 14) / L;
+                            for (const tt of [0.5, 0.5 - room * 0.5, 0.5 + room * 0.5, 0.5 - room, 0.5 + room]) {
+                                const bx = { x: P0[0] + ux * L * tt + nx * o, y: P0[1] + uy * L * tt + ny * o, hw, hh: hh0, ang };
+                                if (boxIn(bx, P) && !placed.some((q) => hit(bx, q))) { done = { bx, o, fs: fs0 }; break; }
+                            }
+                            if (done) break;
+                        }
+                        if (done) break;
+                    }
+                    if (done) {
+                        placed.push(done.bx);
+                        // its dimension line is an obstacle for the other labels too
+                        placed.push({ x: (P0[0] + P1[0]) / 2 + nx * done.o, y: (P0[1] + P1[1]) / 2 + ny * done.o, hw: Math.max(L / 2 - 22, 1), hh: 3, ang });
+                        dims.push(Object.assign(e, { at: done }));
+                    } else {
+                        // too short for any label: a number inside the dag by the side, the length in the list
+                        const r0 = 17, base = [(P0[0] + P1[0]) / 2, (P0[1] + P1[1]) / 2];
+                        let p = null;
+                        for (const o of [r0 + 6, r0 * 2 + 10, r0 * 3 + 14]) for (const s0 of [0, -0.25, 0.25]) {
+                            if (p) break;
+                            const bx = { x: base[0] + ux * L * s0 + nx * o, y: base[1] + uy * L * s0 + ny * o, hw: r0, hh: r0, ang: 0 };
+                            if (boxIn(bx, P) && !placed.some((q) => hit(bx, q))) { placed.push(bx); p = [bx.x, bx.y]; }
+                        }
+                        marks.push({ text, m: p || [base[0] + nx * (r0 + 6), base[1] + ny * (r0 + 6)], fixed: true, seg: [P0, P1] });
+                    }
+                });
+                // lines that are not a side of any dag (open lines): beside the line as before
+                const segs = [];
+                d.lines.filter((l) => l.k !== 'd').forEach((l) => {
+                    const S2 = l.pts.map(X);
+                    for (let j = 0; j < S2.length - 1; j++) if (!covered.has(pk(l.ids[j], l.ids[j + 1]))) segs.push({ P0: S2[j], P1: S2[j + 1], part: l.parts[j] });
+                });
+                segs.forEach((sg) => {
+                    const { P0, P1, part } = sg, L = Math.hypot(P1[0] - P0[0], P1[1] - P0[1]); if (L < 8) return;
+                    const nx = -(P1[1] - P0[1]) / L, ny = (P1[0] - P0[0]) / L;
+                    const text = (part.measured ? '' : '≈') + fmtLen(part.ft, 'ftin'), ang = rot(P0, P1);
+                    const cands = [];
+                    [0.5, 0.36, 0.64, 0.24, 0.76].forEach((tt) => [28, -28, 56, -56].forEach((o) => cands.push([P0[0] + (P1[0] - P0[0]) * tt + nx * o, P0[1] + (P1[1] - P0[1]) * tt + ny * o, ang])));
+                    const at = tryPlace(text, cands, [fsL, fsL * 0.86, fsL * 0.74], { w: 600 });
+                    if (at) sideLabels.push({ text, at });
+                    else marks.push({ text, m: [(P0[0] + P1[0]) / 2, (P0[1] + P1[1]) / 2] });
+                });
+                if (SS.diag) d.lines.filter((l) => l.k === 'd').forEach((l) => {
+                    const P0 = X(l.pts[0]), P1 = X(l.pts[1]), L = Math.hypot(P1[0] - P0[0], P1[1] - P0[1]); if (L < 8) return;
+                    const nx = -(P1[1] - P0[1]) / L, ny = (P1[0] - P0[0]) / L, text = fmtLen(l.parts[0].ft, 'ftin'), ang = rot(P0, P1);
+                    const cands = [];
+                    [0.4, 0.3, 0.55, 0.22, 0.66].forEach((tt) => [18, -18, 40, -40].forEach((o) => cands.push([P0[0] + (P1[0] - P0[0]) * tt + nx * o, P0[1] + (P1[1] - P0[1]) * tt + ny * o, ang])));
+                    const at = tryPlace(text, cands, [fsL * 0.85, fsL * 0.72], {});
+                    if (at) diagLabels.push({ text, at, P0, P1 });
+                    else marks.push({ text, m: [P0[0] + (P1[0] - P0[0]) * 0.4, P0[1] + (P1[1] - P0[1]) * 0.4], diag: true });
+                });
+                // draw: diagonals, sides, dimension lines, labels, dag numbers
+                if (SS.diag) d.lines.filter((l) => l.k === 'd').forEach((l) => { const P0 = X(l.pts[0]), P1 = X(l.pts[1]); g.save(); g.setLineDash([16, 12]); g.lineWidth = 2.6; g.strokeStyle = LINE; g.beginPath(); g.moveTo(P0[0], P0[1]); g.lineTo(P1[0], P1[1]); g.stroke(); g.restore(); });
+                d.lines.filter((l) => l.k !== 'd').forEach((l) => { const S2 = l.pts.map(X); g.save(); g.lineWidth = 5; g.strokeStyle = LINE; g.lineJoin = 'round'; g.beginPath(); S2.forEach((q, j) => (j ? g.lineTo(q[0], q[1]) : g.moveTo(q[0], q[1]))); g.stroke(); g.restore(); });
+                const DIM = '#1e293b';
+                const arrow = (x, y, dx, dy) => { g.beginPath(); g.moveTo(x, y); g.lineTo(x - dx * 14 - dy * 6, y - dy * 14 + dx * 6); g.lineTo(x - dx * 14 + dy * 6, y - dy * 14 - dx * 6); g.closePath(); g.fill(); };
+                dims.forEach((e) => {
+                    const { P0, P1, ux, uy, nx, ny, at } = e, o = at.o, ins = 4;
+                    const A0 = [P0[0] + nx * o + ux * ins, P0[1] + ny * o + uy * ins], A1 = [P1[0] + nx * o - ux * ins, P1[1] + ny * o - uy * ins];
+                    g.save(); g.strokeStyle = DIM; g.fillStyle = DIM;
+                    // short ticks from the corners to the dimension line: where it starts and where it ends
+                    g.lineWidth = 1.6; g.globalAlpha = 0.7;
+                    [P0, P1].forEach((q) => { g.beginPath(); g.moveTo(q[0] + nx * 4, q[1] + ny * 4); g.lineTo(q[0] + nx * (o + 8), q[1] + ny * (o + 8)); g.stroke(); });
+                    g.globalAlpha = 1; g.lineWidth = 2;
+                    g.beginPath(); g.moveTo(A0[0], A0[1]); g.lineTo(A1[0], A1[1]); g.stroke();
+                    arrow(A0[0], A0[1], -ux, -uy); arrow(A1[0], A1[1], ux, uy);
+                    // the length on a white pill that breaks the line
+                    g.translate(at.bx.x, at.bx.y); g.rotate(at.bx.ang);
+                    rr(-at.bx.hw, -at.bx.hh, at.bx.hw * 2, at.bx.hh * 2, at.bx.hh * 0.7); g.fillStyle = 'rgba(255,255,255,.94)'; g.fill();
+                    g.restore();
+                    T(e.text, at.bx.x, at.bx.y + 1, at.fs, { rot: at.bx.ang, align: 'center', color: DIM, w: 600 });
+                });
+                sideLabels.forEach((s0) => T(s0.text, s0.at.x, s0.at.y, s0.at.fs, { rot: s0.at.ang, align: 'center', color: '#1e293b', w: 600, halo: 7 }));
+                diagLabels.forEach((s0) => T(s0.text, s0.at.x, s0.at.y, s0.at.fs, { rot: s0.at.ang, color: '#7f1d1d', align: 'center', halo: 6 }));
+                // no room at all: a small number, the length in the list beside the table
+                marks.forEach((mk, i) => {
+                    const no = digits(i + 1), r0 = 17;
+                    let p = mk.m;
+                    if (!mk.fixed) {
+                        const near = [[0, 0], [0, -34], [0, 34], [-34, 0], [34, 0], [-28, -28], [28, 28], [28, -28], [-28, 28]];
+                        for (const [dx, dy] of near) { const bx = { x: mk.m[0] + dx, y: mk.m[1] + dy, hw: r0, hh: r0, ang: 0 }; if (free(bx)) { placed.push(bx); p = [bx.x, bx.y]; break; } }
+                    }
+                    g.beginPath(); g.arc(p[0], p[1], r0, 0, 7); g.fillStyle = mk.diag ? '#7f1d1d' : INK; g.fill();
+                    T(no, p[0], p[1] + 1, 22, { bold: true, color: '#fff', align: 'center' });
+                    extra.push(`${no}  ${mk.text}`);
+                });
+                dagLab.forEach((L0) => T(L0.text, L0.c0[0], L0.c0[1], L0.sz, { bold: true, align: 'center', halo: 8 }));
+                T(t('dm.drawScale', { f: num(300 / k, 1) }), A.x + A.w - 10, A.y + A.h + 4, 26, { align: 'right', color: MUT });
+            }
+            // the numbered measurements, then the mouza map excerpt, under the table
+            if (extra.length && leftY < my + mh - 120) {
+                T(t('dm.listHead'), tX, leftY + 24, 30, { bold: true, color: TEAL });
+                const colW = tW / 2; let ly = leftY + 70;
+                extra.forEach((s0, i) => { T(s0, tX + (i % 2) * colW, ly + Math.floor(i / 2) * 46, 28, { max: colW - 20 }); });
+                leftY = ly + Math.ceil(extra.length / 2) * 46 + 20;
+            }
+            const mapY = leftY + 10, mapH = my + mh - 50 - mapY;
+            if (map && mapH > 220) { const r = contain(map, tX, mapY, tW, mapH); if (r) { g.lineWidth = 2; g.strokeStyle = '#94a3b8'; g.strokeRect(r.x, r.y, r.w, r.h); } }
+
+            /* ---- bottom: note, signature (or the website's seal), survey type ---- */
+            const by = H - 520, nw = 1060, nh = 290;
+            box(x1, by + 30, nw, nh, { dash: [14, 10], stroke: '#334155', lw: 2.5, r: 6 });
+            wrap(SS.note, nw - 70, 38).slice(0, 5).forEach((l, i, arr) => T(l, x1 + 34, by + 30 + nh / 2 + (i - (arr.length - 1) / 2) * 56, 38, { color: '#1e293b' }));
+            const sx = x1 + nw + 340;
+            const wHead = T(t('dm.by'), sx, by + 40, 40, { bold: true, align: 'center' });
+            g.lineWidth = 3; g.strokeStyle = INK; g.beginPath(); g.moveTo(sx - wHead / 2, by + 68); g.lineTo(sx + wHead / 2, by + 68); g.stroke();
+            if (sign) contain(sign, sx - 210, by + 90, 420, 150);
+            else if (FR.site) {
+                // the website's round seal in place of a signature
+                const R0 = 78, cy0 = by + 168;
+                g.save(); g.globalAlpha = 0.85; g.strokeStyle = TEAL; g.lineWidth = 5; g.beginPath(); g.arc(sx, cy0, R0, 0, 7); g.stroke(); g.lineWidth = 2; g.beginPath(); g.arc(sx, cy0, R0 - 12, 0, 7); g.stroke(); g.restore();
+                T('✓', sx, cy0 - 18, 54, { bold: true, align: 'center', color: TEAL });
+                T(t('dm.seal'), sx, cy0 + 32, 22, { bold: true, align: 'center', color: TEAL, max: R0 * 1.6 });
+            } else { g.lineWidth = 2; g.strokeStyle = '#94a3b8'; g.beginPath(); g.moveTo(sx - 200, by + 225); g.lineTo(sx + 200, by + 225); g.stroke(); }
+            T(FR.name, sx, by + 275, 36, { align: 'center', w: 600, max: 700 });
+            T(FR.qual, sx, by + 325, 32, { align: 'center', color: MUT, max: 700 });
+            const rx = W - x1 - 30;
+            T(t('dm.s.' + SS.survey), rx - 230, by + 250, 40, { align: 'right', color: LINE, bold: true });
+            g.fillStyle = LINE; g.fillRect(rx - 210, by + 236, 210, 26);
+            if (M.verified) {
+                // the verification page: a clear stamp on the sheet itself
+                g.save(); g.translate(W - x1 - 300, by + 120); g.rotate(-0.12);
+                box(-230, -62, 460, 124, { stroke: '#15803d', lw: 6, r: 14 });
+                T(`✓ ${t('dm.verified')}`, 0, 0, 52, { bold: true, align: 'center', color: '#15803d' });
+                g.restore();
+            }
+            T(M.foot || t('dm.madeWith'), W / 2, H - 78, 24, { align: 'center', color: '#94a3b8', max: W - 300 });
+            return { total, mouza: I.mouza, dag: I.dag };
+        }
+
+        /* ---------- verification record (Firestore) ---------- */
+        const newId = () => { const A = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; let s0 = ''; const r = crypto.getRandomValues(new Uint8Array(10)); r.forEach((x) => { s0 += A[x % A.length]; }); return s0; };
+        const fb = () => (CS.fb ? CS.fb() : null);
+        // keep the record small enough for one Firestore document (≤ ~1 MB)
+        async function compact(M) {
+            const m = JSON.parse(JSON.stringify(M));
+            delete m.vid; delete m.qrUrl;
+            if (m.map) { try { m.map = await shrinkUrl(m.map, 800, 'image/jpeg'); } catch (e) { m.map = ''; } }
+            if (m.firm.logo && m.firm.logo.startsWith('data:')) { try { m.firm.logo = await shrinkUrl(m.firm.logo, 360, 'image/png'); } catch (e) { m.firm.logo = ''; } }
+            if (m.firm.sign && m.firm.sign.startsWith('data:')) { try { m.firm.sign = await shrinkUrl(m.firm.sign, 420, 'image/png'); } catch (e) { m.firm.sign = ''; } }
+            let s0 = JSON.stringify(m);
+            if (s0.length > 900000) { m.map = ''; s0 = JSON.stringify(m); }
+            if (s0.length > 900000) { m.firm.logo = ''; m.firm.sign = ''; s0 = JSON.stringify(m); }
+            return s0.length > 950000 ? null : s0;
+        }
+        // create / refresh the record behind the QR. Returns the id, or '' when it could not be saved.
+        async function publish(M, loud) {
+            const F0 = fb();
+            if (!F0 || !F0.ready) { if (loud) toast(t('dm.qrOffline')); return ''; }
+            if (!F0.user) { if (loud) { toast(t('dm.qrLogin')); if (CS.openAccount) CS.openAccount(); } return ''; }
+            const payload = await compact(M);
+            if (!payload) { toast(t('dm.qrBig')); return ''; }
+            const total = M.d.faces.filter((f) => !f.road).reduce((a, f) => a + f.sft, 0);
+            const rec = { v: 1, uid: F0.user.uid, by: F0.user.email || '', payload, mouza: M.info.mouza || '', dag: M.info.dag || '', area: Number((total / AREA_U.dec).toFixed(4)), company: M.firm.company || '', name: M.firm.name || '', updated: CS.serverTime() };
+            let id = S.vids[S.src], fresh = !id;
+            for (let attempt = 0; attempt < 2; attempt++) {
+                if (!id) { id = newId(); fresh = true; }
+                try {
+                    await F0.db.doc(`${COL}/${id}`).set(fresh ? Object.assign({ created: CS.serverTime() }, rec) : rec, { merge: true });
+                    S.vids[S.src] = id; save();
+                    return id;
+                } catch (e) {
+                    // someone else's record (a copied browser profile): start a new one once
+                    if (!fresh && e && e.code === 'permission-denied') { id = ''; continue; }
+                    console.warn('demarcation record:', e);
+                    toast(t(e && e.code === 'permission-denied' ? 'dm.qrRules' : 'dm.qrFail'));
+                    return '';
+                }
+            }
+            return '';
+        }
+        // the sheet for output: with a fresh verification record when the QR is on
+        async function finalModel(loud) {
+            const M = await model();
+            if (M.s.qr) {
+                const id = await publish(M, loud);
+                if (id) { M.vid = id; M.qrUrl = verifyUrl(id); }
+            }
+            linkBox();
+            return M;
+        }
+        function linkBox() {
+            const el = $('#dm-vlink'), id = S.vids[S.src];
+            if (!S.qr) { el.innerHTML = ''; return; }
+            el.innerHTML = id
+                ? `<div class="dm-vok"><i class="fa-solid fa-circle-check"></i><div><b>${esc(t('dm.vReady'))}</b><a href="${esc(verifyUrl(id))}" target="_blank" rel="noopener">${esc(verifyUrl(id))}</a></div><button type="button" class="btn btn-soft btn-sm" data-dmact="copy"><i class="fa-solid fa-copy"></i> ${esc(t('dm.copy'))}</button></div>`
+                : `<div class="dm-vno"><i class="fa-solid fa-qrcode"></i><span>${esc(t('dm.vNone'))}</span><button type="button" class="btn btn-primary btn-sm" data-dmact="publish"><i class="fa-solid fa-shield-halved"></i> ${esc(t('dm.vMake'))}</button></div>`;
+        }
+
+        /* ---------- form ---------- */
+        function sources() {
+            const sel0 = $('#dm-src'); pickSrc();
+            sel0.innerHTML = MAP.sheets().map((x) => `<option value="map:${x.id}">${esc(t('dm.src.map', { n: x.name }))}</option>`).join('') + `<option value="blk">${esc(t('dm.src.blk'))}</option>`;
+            sel0.value = S.src;
+        }
+        function fill() {
+            sources();
+            $$('[data-dm]', pane).forEach((el) => {
+                const k = el.dataset.dm, v0 = FIRM.includes(k) ? FM[k] : S[k];
+                if (el.type === 'checkbox') el.checked = !!v0;
+                else el.value = k === 'date' ? (S.date || today()) : (v0 == null ? '' : v0);
+            });
+            // empty surveyor boxes: the website's own details go on the sheet
+            const ct = ((CS.site && CS.site()) || {}).contact || {};
+            const hint = { company: t('brand.name'), name: t('brand.name'), qual: t('dm.defQual'), mobile: ct.phone || '', email: ct.email || '', office: t('dm.defOffice') };
+            Object.entries(hint).forEach(([k, v0]) => { const el = $('#dm-' + k); if (el) el.placeholder = v0; });
+            ['logo', 'sign', 'map'].forEach((k) => {
+                const url = k === 'map' ? S.map : FM[k], th = $(`[data-pic="${k}"] .dm-thumb`, pane);
+                th.style.backgroundImage = url ? `url("${url}")` : '';
+                th.classList.toggle('has', !!url);
+                $(`[data-dmact="rm"][data-k="${k}"]`, pane).hidden = !url;
+            });
+            linkBox();
+        }
+        async function dags() {
+            const d = await data(), box0 = $('#dm-dags');
+            $('#dm-empty').hidden = d.faces.length > 0;
+            $('#dm-empty span').textContent = t(S.src === 'blk' ? 'dm.empty' : 'dm.emptyMap');
+            $('#dm-empty [data-dmact="goblk"] span').textContent = t(S.src === 'blk' ? 'sv.tab.blk' : 'sv.tab.map');
+            ['mouza', 'thana', 'jl', 'district', 'dag', 'khatian'].forEach((k) => { const el = $('#dm-' + k); if (el) el.placeholder = d.info[k] || ''; });
+            if (!d.faces.length) { box0.innerHTML = ''; return; }
+            box0.innerHTML = `<div class="dm-dags">${d.faces.map((f) => `<div class="dm-dag" data-key="${esc(f.key)}">
+                <input type="color" value="${f.color}" data-dg="color" aria-label="${esc(t('dm.color'))}" title="${esc(t('dm.color'))}">
+                <input class="control" data-dg="name" value="${esc(f.name)}" placeholder="${esc(digits(f.no))}" maxlength="40" aria-label="${esc(t('dm.t.dag'))}"${S.src === 'blk' ? '' : ' readonly title="' + esc(t('dm.nameMap')) + '"'}>
+                <span class="dm-area">${esc(f.road ? t('dm.road') : areaOf(f.sft, S.unit))}</span>
+                <label class="dm-check"><input type="checkbox" data-dg="road"${f.road ? ' checked' : ''}> ${esc(t('dm.road'))}</label>
+            </div>`).join('')}</div>`;
+        }
+        let timer = 0, busy = false, again = false;
+        function preview() {
+            clearTimeout(timer);
+            timer = setTimeout(async () => {
+                if (busy) { again = true; return; }
+                busy = true;
+                try { const w = cv.parentNode.clientWidth || 600; await paint(cv, Math.min(1, (w * Math.min(window.devicePixelRatio || 1, 2)) / W), await model()); } catch (e) { console.warn(e); }
+                busy = false;
+                if (again) { again = false; preview(); }
+            }, 220);
+        }
+        pane.addEventListener('input', (e) => {
+            const el = e.target;
+            if (el.dataset.dm) {
+                const k = el.dataset.dm, v0 = el.type === 'checkbox' ? el.checked : el.value;
+                if (FIRM.includes(k)) FM[k] = sv(v0, 140); else S[k] = typeof v0 === 'boolean' ? v0 : sv(v0, 400);
+                if (k === 'unit' || k === 'src') dags();
+                if (k === 'src' || k === 'qr') linkBox();
+                save(); preview(); return;
+            }
+            const row = el.closest('[data-key]');
+            if (row && el.dataset.dg) {
+                const key = row.dataset.key, o = S.faces[key] = Object.assign({ color: '', road: false }, S.faces[key]);
+                if (el.dataset.dg === 'color') o.color = el.value;
+                if (el.dataset.dg === 'road') o.road = el.checked;
+                if (el.dataset.dg === 'name' && S.src === 'blk') BLOCK.setFaceName(key, el.value);
+                save(); if (el.dataset.dg === 'road') dags(); preview();
+            }
+        });
+        pane.addEventListener('change', async (e) => {
+            const el = e.target; if (!el.dataset.up || !el.files || !el.files[0]) return;
+            const k = el.dataset.up, f = el.files[0]; el.value = '';
+            try {
+                const url = await shrink(f, k === 'map' ? 1500 : 700, k === 'map' ? 'image/jpeg' : 'image/png');
+                if (k === 'map') S.map = url; else FM[k] = url;
+                save(); fill(); preview();
+            } catch (err) { toast(t('dm.badImg')); }
+        });
+        pane.addEventListener('click', async (e) => {
+            const b = e.target.closest('[data-dmact], [data-dmout]'); if (!b) return;
+            const a = b.dataset.dmact;
+            if (a === 'goblk') { setTab(S.src === 'blk' ? 'blk' : 'map'); return; }
+            if (a === 'rm') { const k = b.dataset.k; if (k === 'map') S.map = ''; else FM[k] = ''; save(); fill(); preview(); return; }
+            if (a === 'copy') { try { await navigator.clipboard.writeText(verifyUrl(S.vids[S.src])); toast(t('dm.copied')); } catch (er) { /* ok */ } return; }
+            if (a === 'publish') { MAP.work(b, async () => { if (!(await data()).faces.length) { toast(t(S.src === 'blk' ? 'dm.empty' : 'dm.emptyMap')); return; } const M = await finalModel(true); if (M.vid) toast(t('dm.vDone')); preview(); }); return; }
+            if (b.dataset.dmout) {
+                MAP.work(b, async () => {
+                    if (!(await data()).faces.length) { toast(t(S.src === 'blk' ? 'dm.empty' : 'dm.emptyMap')); return; }
+                    const M = await finalModel(false);
+                    preview();
+                    await MAP.sheetOut(b.dataset.dmout, async () => {
+                        const c = document.createElement('canvas'), r = await paint(c, 1, M);
+                        return { c, title: [M.s.head, r.mouza, r.dag && `${t('dm.f.dag')} ${r.dag}`].filter(Boolean).join(' '), paper: 'a4', land: false, total: r.total };
+                    });
+                });
+            }
+        });
+
+        /* ---------- the verification page (#verify/ID), open to everyone ---------- */
+        async function verify(id) {
+            const root = $('#vf-root'); if (!root) return;
+            id = String(id || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 24);
+            root.innerHTML = `<div class="vf-state"><i class="fa-solid fa-spinner fa-spin"></i> ${esc(t('dm.vLoading'))}</div>`;
+            let F0 = fb();
+            for (let i = 0; i < 30 && (!F0 || !F0.ready); i++) { await new Promise((r) => setTimeout(r, 200)); F0 = fb(); }
+            const bad = (msg) => { root.innerHTML = `<div class="vf-state bad"><i class="fa-solid fa-triangle-exclamation"></i><div><b>${esc(t('dm.vNotFound'))}</b><p>${esc(msg)}</p><code>${esc(id || '—')}</code></div></div>`; };
+            if (!id) { bad(t('dm.vBadId')); return; }
+            if (!F0 || !F0.ready) { bad(t('dm.qrOffline')); return; }
+            let snap;
+            try { snap = await F0.db.doc(`${COL}/${id}`).get(); } catch (e) { bad(t('dm.vErr')); return; }
+            if (!snap || !snap.exists) { bad(t('dm.vBadId')); return; }
+            const r = snap.data();
+            let M; try { M = JSON.parse(r.payload); } catch (e) { bad(t('dm.vErr')); return; }
+            M.vid = id; M.qrUrl = verifyUrl(id); M.verified = true;
+            const when = (x) => { try { const d0 = x && x.toDate ? x.toDate() : null; return d0 ? digits(d0.toLocaleString(CS.S.lang === 'bn' ? 'bn-BD' : 'en-GB', { dateStyle: 'medium', timeStyle: 'short' })) : '—'; } catch (e) { return '—'; } };
+            const total = M.d.faces.filter((f) => !f.road).reduce((a, f) => a + f.sft, 0);
+            const rowsV = [[t('dm.vno'), id], [t('sv.i.mouza'), M.info.mouza], [t('dm.f.jl'), M.info.jl], [t('dm.f.dag'), M.info.dag || M.d.faces.filter((f) => !f.road).map((f) => f.label).join(', ')], [t('dm.t.area'), `${areaOf(total, 'dec')} · ${areaOf(total, 'katha')} · ${areaOf(total, 'sft')}`], [t('dm.by'), [...new Set([M.firm.name, M.firm.company].filter(Boolean))].join(' — ')], [t('dm.date'), fmtD(M.s.date)], [t('dm.vCreated'), when(r.created)], [t('dm.vUpdated'), when(r.updated)]].filter(([, v0]) => v0);
+            root.innerHTML = `<div class="vf-ok"><div class="vf-badge"><i class="fa-solid fa-circle-check"></i></div><div><h2>${esc(t('dm.vTitle'))}</h2><p>${esc(t('dm.vSub', { s: t('brand.name') }))}</p></div></div>
+                <div class="vf-grid">
+                    <div class="vf-info card"><div class="card-body"><dl>${rowsV.map(([a, b]) => `<dt>${esc(a)}</dt><dd>${esc(a === t('dm.vno') ? String(b) : digits(String(b)))}</dd>`).join('')}</dl>
+                        <div class="vf-btns"><button type="button" class="btn btn-primary btn-sm" data-vf="pdf"><i class="fa-solid fa-file-pdf"></i> PDF</button><button type="button" class="btn btn-soft btn-sm" data-vf="print"><i class="fa-solid fa-print"></i> ${esc(t('sv.x.print'))}</button><button type="button" class="btn btn-soft btn-sm" data-vf="copy"><i class="fa-solid fa-link"></i> ${esc(t('dm.copy'))}</button></div>
+                        <small class="set-help">${esc(t('dm.vNote'))}</small></div></div>
+                    <div class="vf-sheet"><canvas id="vf-canvas" width="827" height="1170"></canvas></div>
+                </div>`;
+            const c = $('#vf-canvas');
+            await paint(c, Math.min(1, (c.parentNode.clientWidth || 700) * Math.min(window.devicePixelRatio || 1, 2) / W), M);
+            root.onclick = async (e) => {
+                const b = e.target.closest('[data-vf]'); if (!b) return;
+                if (b.dataset.vf === 'copy') { try { await navigator.clipboard.writeText(verifyUrl(id)); toast(t('dm.copied')); } catch (er) { /* ok */ } return; }
+                MAP.work(b, () => MAP.sheetOut(b.dataset.vf, async () => { const c2 = document.createElement('canvas'), r2 = await paint(c2, 1, M); return { c: c2, title: [M.s.head, r2.mouza, id].filter(Boolean).join(' '), paper: 'a4', land: false, total: r2.total }; }));
+            };
+        }
+
+        return {
+            show() { fill(); dags(); preview(); },
+            relabel() { fill(); dags(); if (!pane.hidden) preview(); },
+            verify,
+            _paint: async (c, sc) => paint(c, sc, await model()),
+            _model: model,
         };
     })();
 
@@ -4154,7 +5240,14 @@
             return DIRS[Math.round(deg / 45) % 8];
         }
         const sideDir = (p, i) => (p.dirs && DIRS.includes(p.dirs[i]) ? p.dirs[i] : dirOf(p.pts[i], p.pts[(i + 1) % p.pts.length], labelPt(p.pts)));
-        const save = () => storage.set(STORE, D);
+        /* ---------- several maps (sheets) side by side ----------
+           Sheet "s1" keeps the old keys, so a map saved before stays where it was. */
+        const SHK = 'cc.survey.sheets';
+        let SH = (() => { const o = storage.get(SHK, null); const list = o && Array.isArray(o.list) ? o.list.filter((x) => x && typeof x.id === 'string').map((x) => ({ id: x.id.slice(0, 20), name: String(x.name || '').slice(0, 40) })) : []; if (!list.length) list.push({ id: 's1', name: '' }); return { list, cur: o && list.some((x) => x.id === o.cur) ? o.cur : list[0].id, next: Math.max(Number(o && o.next) || 2, ...list.map((x) => Number(x.id.slice(1)) + 1 || 2)) }; })();
+        const stKey = (id) => (id === 's1' ? STORE : `${STORE}@${id}`);
+        const imgKey = (id) => (id === 's1' ? 'img' : `img@${id}`);
+        const saveSH = () => storage.set(SHK, SH);
+        const save = () => storage.set(stKey(SH.cur), D);
         function snapshot() { const c = Object.assign({}, D); delete c.img; return JSON.stringify(c); }
         function commit() {
             hist = hist.slice(0, hi + 1);
@@ -5101,7 +6194,7 @@
             D.img = { w: im.naturalWidth, h: im.naturalHeight, name: meta.name, pages: meta.pages, page: meta.page, shrink, dpiAuto: meta.dpiAuto, pdf: !!meta.pdf };
             if (IMG && IMG.src.startsWith('blob:')) URL.revokeObjectURL(IMG.src);
             IMG = im;
-            await IDB.set('img', { blob });
+            await IDB.set(imgKey(SH.cur), { blob });
             if (fresh) { fitted = false; fit(); }
             commit();
         }
@@ -5109,13 +6202,123 @@
             scaleGeom(F());
             D.scale = Object.assign(D.scale, { f: 1, how: 'none' });
             D.img = null; IMG = null; pdfDoc = null;
-            IDB.del('img');
+            IDB.del(imgKey(SH.cur));
             redivideAll(); commit(); fit();
         }
         $('#sv-up').addEventListener('click', () => $('#sv-file').click());
-        $('#sv-file').addEventListener('change', (e) => { const f = e.target.files[0]; e.target.value = ''; openFile(f); });
+        $('#sv-file').addEventListener('change', (e) => { const fs = [...e.target.files]; e.target.value = ''; openFiles(fs, !!e.target.dataset.newSheet); delete e.target.dataset.newSheet; });
         stage.addEventListener('dragover', (e) => e.preventDefault());
-        stage.addEventListener('drop', (e) => { e.preventDefault(); const f = e.dataTransfer.files && e.dataTransfer.files[0]; if (f) openFile(f); });
+        stage.addEventListener('drop', (e) => { e.preventDefault(); const fs = e.dataTransfer.files ? [...e.dataTransfer.files] : []; if (fs.length) openFiles(fs, false); });
+
+        /* ---------- sheets: switch, add, rename, remove ---------- */
+        const sheetName = (x, i) => x.name || t('sv.sh.n', { n: digits(i + 1) });
+        const isEmpty = () => !D.img && !D.plots.length && !D.marks.length;
+        function renderSheets() {
+            const bar = $('#sv-sheets');
+            bar.innerHTML = SH.list.map((x, i) => `<div class="sv-sheet${x.id === SH.cur ? ' on' : ''}" data-sh="${x.id}">
+                    <button type="button" class="sv-sh-go" role="tab" aria-selected="${x.id === SH.cur}" data-shact="go" title="${esc(t('sv.sh.renameH'))}"><i class="fa-regular fa-map"></i><span>${esc(sheetName(x, i))}</span></button>
+                    ${x.id === SH.cur ? `<button type="button" class="sv-sh-x" data-shact="ren" title="${esc(t('sv.sh.rename'))}" aria-label="${esc(t('sv.sh.rename'))}"><i class="fa-solid fa-pen"></i></button>` : ''}
+                    ${SH.list.length > 1 ? `<button type="button" class="sv-sh-x" data-shact="del" title="${esc(t('sv.sh.del'))}" aria-label="${esc(t('sv.sh.del'))}"><i class="fa-solid fa-xmark"></i></button>` : ''}
+                </div>`).join('') + `<button type="button" class="btn btn-soft btn-sm sv-sh-add" data-shact="add"><i class="fa-solid fa-plus"></i> <span>${esc(t('sv.sh.add'))}</span></button>`;
+        }
+        async function loadSheet(id) {
+            if (id !== SH.cur) { save(); SH.cur = id; saveSH(); }
+            D = sanitize(storage.get(stKey(id), null));
+            if (IMG && IMG.src && IMG.src.startsWith('blob:')) URL.revokeObjectURL(IMG.src);
+            IMG = null; pdfDoc = null; analysis = null;
+            sel = null; selV = null; draft = null; calib = []; mA = null; rect4 = []; northPts = [];
+            if (D.img) {
+                const rec = await IDB.get(imgKey(id));
+                if (rec && rec.blob) { try { IMG = await loadImg(URL.createObjectURL(rec.blob)); } catch (e) { IMG = null; } }
+                if (!IMG) D.img = null;
+            }
+            hist = [snapshot()]; hi = 0;
+            syncHist(); syncOpts(); renderSide(); renderSheets(); fitted = false; fit();
+        }
+        function newSheet(name) {
+            const x = { id: 's' + SH.next++, name: String(name || '').slice(0, 40) };
+            SH.list.push(x); saveSH();
+            return x;
+        }
+        const baseName = (f) => String(f.name || '').replace(/\.[a-z0-9]+$/i, '').slice(0, 40);
+        // several maps at once: each file becomes its own sheet
+        async function openFiles(files, forceNew) {
+            files = files.filter(Boolean); if (!files.length) return;
+            for (let i = 0; i < files.length; i++) {
+                if (i > 0 || D.img || (forceNew && !isEmpty())) {
+                    const x = newSheet(baseName(files[i]));
+                    await loadSheet(x.id);
+                } else {
+                    const cur = SH.list.find((x) => x.id === SH.cur); if (cur && !cur.name) { cur.name = baseName(files[i]); saveSH(); }
+                }
+                await openFile(files[i]);
+            }
+            if (files.length > 1) toast(t('sv.sh.added', { n: digits(files.length) }));
+            renderSheets();
+        }
+        $('#sv-sheets').addEventListener('click', async (e) => {
+            const b = e.target.closest('[data-shact]'); if (!b) return;
+            const a = b.dataset.shact, id = b.closest('[data-sh]') && b.closest('[data-sh]').dataset.sh;
+            if (a === 'go' && id !== SH.cur) { await loadSheet(id); return; }
+            if (a === 'add') { const f = $('#sv-file'); f.dataset.newSheet = '1'; f.click(); return; }
+            if (a === 'ren' || (a === 'go' && id === SH.cur && e.detail > 1)) {
+                const x = SH.list.find((y) => y.id === SH.cur), v = window.prompt(t('sv.sh.rename'), x.name || '');
+                if (v !== null) { x.name = v.trim().slice(0, 40); saveSH(); renderSheets(); }
+                return;
+            }
+            if (a === 'del') {
+                const i = SH.list.findIndex((y) => y.id === id), x = SH.list[i];
+                if (!window.confirm(t('sv.sh.delQ', { n: sheetName(x, i) }))) return;
+                SH.list.splice(i, 1);
+                try { storage.set(stKey(id), null); } catch (er) { /* ok */ }
+                IDB.del(imgKey(id));
+                if (id === SH.cur) { SH.cur = SH.list[Math.max(0, i - 1)].id; saveSH(); await loadSheet(SH.cur); } else { saveSH(); renderSheets(); }
+            }
+        });
+
+        /* ---------- what the demarcation sheet needs from a map sheet ---------- */
+        async function dmFrom(id) {
+            const keep = D, other = id && id !== SH.cur;
+            const d0 = other ? sanitize(storage.get(stKey(id), null)) : D;
+            D = d0;
+            try {
+                const f = F(), K = (q) => `${Math.round(q[0] * f * 100)}:${Math.round(q[1] * f * 100)}`;
+                const faces = [], seg = new Map();
+                D.plots.forEach((p, pi) => {
+                    const ps = parts(p), list = ps.length ? ps.map((q) => ({ pts: q.pts, name: q.rest ? '' : (p.div.shares[q.i] || {}).name || '', sub: q.i, owner: '' })) : [{ pts: p.pts, name: p.name, sub: -1, owner: p.owner }];
+                    list.forEach((q) => {
+                        const pts = q.pts.map((v) => [v[0] * f, v[1] * f]), ids = q.pts.map(K);
+                        faces.push({ key: `m:${id || SH.cur}:${p.id}:${q.sub}`, no: faces.length + 1, name: q.sub >= 0 ? `${plotName(p)}${q.name ? ' (' + q.name + ')' : '-' + digits(q.sub + 1)}` : plotName(p), owner: q.owner, pts, ids, sft: pArea(pts), color: q.sub >= 0 ? '' : p.color, rigid: true, sides: [] });
+                        pts.forEach((v, i) => {
+                            const j = (i + 1) % pts.length, a = ids[i], b = ids[j]; if (a === b) return;
+                            const k0 = a < b ? a + '|' + b : b + '|' + a;
+                            if (!seg.has(k0)) seg.set(k0, { k: 's', pts: [v, pts[j]], ids: [a, b], parts: [{ ft: dist(v, pts[j]), measured: true }] });
+                        });
+                    });
+                });
+                // a piece of the map around the plots, for the sheet
+                let crop = '';
+                if (D.img && faces.length) {
+                    let img = other ? null : IMG;
+                    if (!img) { const rec = await IDB.get(imgKey(id)); if (rec && rec.blob) { try { img = await loadImg(URL.createObjectURL(rec.blob)); } catch (er) { img = null; } } }
+                    if (img) {
+                        let P = []; D.plots.forEach((p) => { P = P.concat(p.pts); });
+                        const b = bbox(P), mw = (b.x1 - b.x0) * 0.9 + 40, mh = (b.y1 - b.y0) * 0.9 + 40;
+                        const x0 = Math.max(0, b.x0 - mw), y0 = Math.max(0, b.y0 - mh), x1 = Math.min(D.img.w, b.x1 + mw), y1 = Math.min(D.img.h, b.y1 + mh);
+                        const k = Math.min(1, 1200 / Math.max(x1 - x0, y1 - y0)), c = document.createElement('canvas');
+                        c.width = Math.max(1, Math.round((x1 - x0) * k)); c.height = Math.max(1, Math.round((y1 - y0) * k));
+                        const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height);
+                        g.drawImage(img, x0, y0, x1 - x0, y1 - y0, 0, 0, c.width, c.height);
+                        // mark the plots on the excerpt
+                        g.lineWidth = Math.max(2, c.width / 260); g.strokeStyle = '#dc2626';
+                        D.plots.forEach((p) => { g.beginPath(); p.pts.forEach((q, i) => { const X = (q[0] - x0) * k, Y = (q[1] - y0) * k; if (i) g.lineTo(X, Y); else g.moveTo(X, Y); }); g.closePath(); g.stroke(); });
+                        crop = c.toDataURL('image/jpeg', 0.85);
+                    }
+                }
+                const I = D.info || {};
+                return { north: D.north || 0, faces, lines: [...seg.values()], crop, info: { mouza: I.mouza || '', jl: I.jl || '', dag: I.dag || '', district: I.district || '', thana: I.upazila || '', khatian: I.khatian || '' } };
+            } finally { D = keep; }
+        }
 
         /* ---------- auto tools: straighten, auto plot, find all ---------- */
         function addPlot(P) {
@@ -5168,7 +6371,7 @@
                 if (IMG && IMG.src.startsWith('blob:')) URL.revokeObjectURL(IMG.src);
                 IMG = im; analysis = null; rect4 = [];
                 D.img = Object.assign({}, D.img, { w: OW, h: OH, shrink: 1, straight: true, pdf: false });
-                await IDB.set('img', { blob });
+                await IDB.set(imgKey(SH.cur), { blob });
                 redivideAll(); fitted = false; fit(); commit();
                 toast(t('sv.sc.straightDone'));
             } catch (err) { console.warn(err); toast(t('sv.imgFail')); }
@@ -5634,7 +6837,7 @@
         /* ---------- project file ---------- */
         const toDataUrl = (blob) => new Promise((res) => { const r = new FileReader(); r.onload = () => res(r.result); r.onerror = () => res(null); r.readAsDataURL(blob); });
         $('#sv-save').addEventListener('click', async () => {
-            const rec = D.img ? await IDB.get('img') : null;
+            const rec = D.img ? await IDB.get(imgKey(SH.cur)) : null;
             const image = rec && rec.blob ? await toDataUrl(rec.blob) : null;
             const blob = new Blob([JSON.stringify({ app: 'construction-solution-survey', v: 1, data: D, image })], { type: 'application/json' });
             const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
@@ -5653,8 +6856,8 @@
                 if (j.image && D.img) {
                     const blob = await (await fetch(j.image)).blob();
                     IMG = await loadImg(URL.createObjectURL(blob));
-                    await IDB.set('img', { blob });
-                } else { D.img = null; IDB.del('img'); if (D.scale.how !== 'none') { D.scale.how = 'none'; } }
+                    await IDB.set(imgKey(SH.cur), { blob });
+                } else { D.img = null; IDB.del(imgKey(SH.cur)); if (D.scale.how !== 'none') { D.scale.how = 'none'; } }
                 sel = null; selV = null; hist = [snapshot()]; hi = 0;
                 save(); syncHist(); syncOpts(); renderSide(); fitted = false; fit();
                 toast(t('sv.x.opened'));
@@ -5662,7 +6865,7 @@
         });
         $('#sv-new').addEventListener('click', () => {
             if (!window.confirm(t('sv.x.newQ'))) return;
-            D = blank(); IMG = null; pdfDoc = null; IDB.del('img');
+            D = blank(); IMG = null; pdfDoc = null; IDB.del(imgKey(SH.cur));
             sel = null; selV = null; draft = null; calib = []; mA = null;
             syncOpts(); commit(); fitted = false; fit();
         });
@@ -5688,8 +6891,8 @@
         }
 
         /* ---------- start ---------- */
-        const fresh = !storage.get(STORE, null);
-        D = sanitize(storage.get(STORE, null));
+        const fresh = !storage.get(stKey(SH.cur), null);
+        D = sanitize(storage.get(stKey(SH.cur), null));
         function useDefaults() {
             // admin defaults for people who have not set anything yet
             if (!fresh || D.plots.length || D.img) return;
@@ -5704,8 +6907,9 @@
         syncHist(); syncOpts();
         setTool('select');
         renderSide();
+        renderSheets();
         if (D.img) {
-            IDB.get('img').then(async (rec) => {
+            IDB.get(imgKey(SH.cur)).then(async (rec) => {
                 if (rec && rec.blob) { try { IMG = await loadImg(URL.createObjectURL(rec.blob)); } catch (e) { IMG = null; } }
                 if (!IMG) { D.img = null; }
                 fitted = false; renderSide(); fit();
@@ -5716,6 +6920,11 @@
             addFromFeet,
             fieldOut(kind, spec) { return deliver(kind, () => fieldSheet(spec)); },
             listOut(kind, spec) { return deliver(kind, () => listSheet(spec)); },
+            sheetOut(kind, make) { return deliver(kind, make); },
+            sheets: () => SH.list.map((x, i) => ({ id: x.id, name: sheetName(x, i), cur: x.id === SH.cur })),
+            hasPlots: () => !!(D && D.plots.length),
+            dmFrom,
+            _D: () => D,
             work,
             applyShares(list) {
                 const p = sel && plotById(sel);
@@ -5727,7 +6936,7 @@
                 return true;
             },
             show() { resize(); draw(); },
-            relabel() { if (!D) return; $('#sv-hint').textContent = t('sv.h.' + tool); syncOpts(); renderSide(); draw(); },
+            relabel() { if (!D) return; $('#sv-hint').textContent = t('sv.h.' + tool); syncOpts(); renderSide(); renderSheets(); draw(); },
             config() {
                 useDefaults(); syncOpts();
                 const c = CFGX();
@@ -5792,7 +7001,7 @@
         if (!AF || (AF.dataset.dirty === '1' && !force)) return;
         const c = CFGX(), el = (n) => AF.elements[n];
         el('svEnabled').checked = c.enabled !== false; el('svPro').checked = c.pro !== false; el('svShowcase').checked = c.showcase !== false;
-        ['map', 'field', 'blk', 'inh', 'kh', 'conv'].forEach((k) => { if (el('free_' + k)) el('free_' + k).checked = !!c.free[k]; });
+        ['map', 'field', 'blk', 'dmc', 'inh', 'kh', 'conv'].forEach((k) => { if (el('free_' + k)) el('free_' + k).checked = !!c.free[k]; });
         el('tMagic').checked = c.tools.magic !== false; el('tKml').checked = c.tools.kml !== false; el('tWa').checked = c.tools.wa !== false; el('tSketch').checked = c.tools.sketch !== false;
         el('ratio').value = c.defaults.ratio; el('paper').value = c.defaults.paper; el('len').value = c.defaults.len; el('area').value = c.defaults.area;
         el('kani').value = c.units.kani; el('ganda').value = c.units.ganda; el('katha').value = c.units.katha;
@@ -5806,7 +7015,7 @@
             const el = (n) => AF.elements[n], numOf = (n) => { const v = CS.parseNum(el(n).value); return Number.isFinite(v) && v > 0 ? v : null; };
             const units = {};
             for (const k of ['kani', 'ganda', 'katha']) { const v = numOf(k); if (v === null) { toast(t('admin.badNumber')); el(k).focus(); return; } units[k] = v; }
-            const free = {}; ['map', 'field', 'blk', 'inh', 'kh', 'conv'].forEach((k) => { if (el('free_' + k)) free[k] = el('free_' + k).checked; });
+            const free = {}; ['map', 'field', 'blk', 'dmc', 'inh', 'kh', 'conv'].forEach((k) => { if (el('free_' + k)) free[k] = el('free_' + k).checked; });
             CS.adminSave({ survey: {
                 enabled: el('svEnabled').checked, pro: el('svPro').checked, showcase: el('svShowcase').checked, free,
                 tools: { magic: el('tMagic').checked, kml: el('tKml').checked, wa: el('tWa').checked, sketch: el('tSketch').checked },
@@ -5818,14 +7027,15 @@
 
     window.SURVEY = {
         show() { if (tab === 'map') MAP.show(); },
-        relabel() { FIELD.relabel(); CONV.render(); KH.relabel(); INH.build(); BLOCK.build(); MAP.relabel(); renderHome(); applyConfig(); },
+        relabel() { FIELD.relabel(); CONV.render(); KH.relabel(); INH.build(); BLOCK.build(); DMC.relabel(); MAP.relabel(); renderHome(); applyConfig(); },
         lock,
         config() { applyConfig(); adminFill(); },
         adminFill: () => adminFill(),
         _inhRefresh: () => { if (typeof INH !== 'undefined') INH.build(); },
-        _map: MAP, _kh: KH, _inh: INH, _sk: SKETCH, _blk: BLOCK,
+        _map: MAP, _kh: KH, _inh: INH, _sk: SKETCH, _blk: BLOCK, _dmc: DMC,
+        verify: (id) => DMC.verify(id),
     };
-    setTab(['map', 'field', 'blk', 'inh', 'kh', 'conv'].includes(tab) ? tab : 'map');
+    setTab(['map', 'field', 'blk', 'dmc', 'inh', 'kh', 'conv'].includes(tab) ? tab : 'map');
     CS.applyI18n();
     try { const pr = CS.pro ? CS.pro() : { canUse: true }; lock(!pr.canUse, false, false); } catch (e) { /* ok */ }
     if (CS.page() === 'survey') window.SURVEY.show();
